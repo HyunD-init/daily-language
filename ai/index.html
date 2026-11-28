@@ -294,6 +294,7 @@
   <!-- INDEX:START — 새 회차는 이 목록 맨 위에 <a> 하나 추가 -->
   <nav class="toc">
     <div class="toc-label">회차</div>
+    <a href="#a72"><span class="n">72회차</span><span class="t">OpenAI, GPT-6가 전용 단백질 AI 없이 설계한 소형 결합 단백질 322개 중 35개가 실제로 표적에 붙었다고 발표 — 적중률 10.9%, 표적 5개 기준 (OpenAI 자체 실험, 프리프린트)</span><span class="gloss">연구 논문 · 신약개발</span></a>
     <a href="#a71"><span class="n">71회차</span><span class="t">미 상무부 BIS, 중국계 기업에 연산력을 빌려주는 해외 데이터센터로 가는 AI 칩에 허가 요건 — 합산 1,200만 TPP 초과가 기준, 싱가포르·말레이시아·인도네시아·태국·브라질은 수출 자체에 허가 필요 (연방관보 원문 미열람)</span><span class="gloss">규제·정책 · 반도체 수출통제</span></a>
     <a href="#a70"><span class="n">70회차</span><span class="t">앤트로픽, 클로드 에이전트로 Messages API를 파이썬에서 러스트로 이전 — 요청당 CPU 약 70%·메모리 80% 이상 감소, 첫 토큰 지연 중앙값 약 20% 단축 (앤트로픽 자체 측정)</span><span class="gloss">소프트웨어 엔지니어링 · 인프라</span></a>
     <a href="#a69"><span class="n">69회차</span><span class="t">구글 클라우드, 병원·보험사용 에이전트 '제미나이 포 헬스케어' 미국 프리뷰 공개 — Epic·Oracle Health 읽기 전용 연동, 출시 고객 7곳 (제품 성능 수치는 미공개)</span><span class="gloss">의료 AI · 에이전트·제품</span></a>
@@ -369,6 +370,91 @@
   <!-- INDEX:END -->
 
   <!-- ENTRIES:START — 새 회차 <article class="entry">는 이 줄 바로 아래에 -->
+<article class="entry" id="a72">
+  <div class="entry-meta">
+    <span class="chip">72회차</span>
+    <span>2026년 11월 29일</span>
+    <span class="chip type">연구 논문 · 신약개발</span>
+  </div>
+
+  <h2 class="headword">OpenAI, GPT-6가 전용 단백질 AI 없이 설계한 소형 결합 단백질 322개 중 35개가 실제로 표적에 붙었다고 발표 — 적중률 10.9%, 표적 5개 기준 (OpenAI 자체 실험, 프리프린트)</h2>
+  <div class="lede">GPT-6 as a Universal Foundation Model for Protein Biology · OpenAI · 2026년 11월 24일 (원문 미열람)</div>
+
+  <div class="callout blue">
+    <span class="ico">💡</span>
+    <div class="body">
+      <p>OpenAI가 GPT-6 계열 모델에게 표적 단백질의 3차원 구조와 붙을 자리만 주고, 전용 단백질 설계 AI를 쓰지 않고 추론과 코드만으로 결합 단백질을 설계하게 한 실험 결과를 공개했다. 파트너 연구소 오나바(Onava)가 설계안 322개를 실제로 합성해 시험했고 35개(10.9%)가 표적에 결합했다. 표적별 적중률 차이는 매우 크고, OpenAI 스스로 "아직 모델이 처음부터 끝까지 결합 단백질을 만들어낸다고 할 수는 없다"고 적었다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>무슨 일인가</h3>
+  <p>단백질 설계는 그동안 전용 모델의 영역이었다. 워싱턴대 베이커 랩의 RFdiffusion처럼 단백질 구조 데이터로만 학습한 생성 모델이 표적에 붙는 작은 단백질(미니바인더, minibinder)의 뼈대를 만들고, ProteinMPNN 계열이 그 뼈대에 맞는 아미노산 서열을 채우고, AlphaFold 같은 구조 예측기가 걸러내는 식이다. 범용 언어모델은 이 파이프라인을 호출하는 '도구 사용자' 역할에 머물렀다.</p>
+  <p>OpenAI는 11월 24일 발표문과 함께 프리프린트를 내고, 범용 모델 자체가 그 뼈대 생성 단계를 직접 할 수 있다고 주장했다. 공개된 것은 발표문과 PDF 프리프린트이고, 심사를 거친 논문은 아니다. 가중치나 설계 서열, 코드가 공개됐다는 언급은 보도에서 확인되지 않는다. 실험에 쓰인 모델 중 일부는 아직 출시되지 않은 내부 모델이다.</p>
+
+  <h3><span class="marker">/</span>핵심 내용</h3>
+  <div class="facts">
+    <div class="fact"><span class="k">발표 주체</span><span class="v">OpenAI, 웻랩 실험은 파트너 연구소 오나바(Onava)</span></div>
+    <div class="fact"><span class="k">무엇을</span><span class="v">프리프린트 「GPT-6 as a Universal Foundation Model for Protein Biology」 — GPT-6 계열이 전용 단백질 모델 없이 미니바인더 뼈대를 설계한 실험</span></div>
+    <div class="fact"><span class="k">웻랩 결과</span><span class="v"><b>322개 중 35개 결합(10.9%)</b> — 표적별 결합 수는 IL-17A 18, VEGF-A 8, PD-L1 5, IL-7Rα 3, TrkA 1 (표적별 설계 개수는 보도에 없음)</span></div>
+    <div class="fact"><span class="k">서열 재설계</span><span class="v">기존 단백질의 서열을 가리고 다시 채우게 한 과제에서 MDM2 결합체 88개 중 75개(85%), VEGF-A 42개 중 26개(62%), PD-1 59개 중 8개(14%)가 결합</span></div>
+    <div class="fact"><span class="k">항체 조각</span><span class="v">VHH(단일도메인 항체) 6종의 고리 부위를 다시 설계한 182개 중 128개(70%)가 IL-4Rα에 결합, 치료용 항체 5종을 재설계한 272개 중 179개(66%)가 원래 표적에 결합</span></div>
+    <div class="fact"><span class="k">계산 벤치마크</span><span class="v">MotifBench(30개 과제) 내부 모델 43.7% 대 RFdiffusion 27.8%. 반면 구조 예측 TM-score 평균은 GPT-5.6 0.16, GPT-6.2 0.26, 내부 모델 0.38으로 전용 모델 ESMFold2의 0.93에 크게 못 미침</span></div>
+    <div class="fact"><span class="k">공개 범위</span><span class="v">발표문과 PDF 프리프린트. 심사 전이고 외부 기관 재현 없음</span></div>
+  </div>
+
+  <h3><span class="marker">/</span>어떻게 동작하나</h3>
+  <p>핵심 실험의 입력은 표적 단백질의 3차원 구조와 "여기에 붙어라"로 표시한 결합 부위다. 모델은 전용 단백질 생성 모델을 호출하지 않고, 스스로 코드를 써서 결합 단백질의 백본(backbone, 아미노산 사슬의 골격 좌표)을 만들어냈다. 즉 모델이 내놓은 것은 서열이 아니라 3차원 형태다.</p>
+  <p>그 뼈대에 들어갈 아미노산 서열은 전용 도구 SolubleMPNN이 채웠고, 합성할 후보를 고르는 단계에서도 Boltz-2, OpenDDE, ESMFold2 같은 전용 구조·결합 예측 모델이 필터로 쓰였다(보도 기준, 필터 기준값은 공개되지 않았다). 그래서 이 결과는 '범용 모델 단독'이 아니라 '뼈대 생성만 범용 모델로 바꾼 파이프라인'의 성적이다. OpenAI도 종단 간(end-to-end) 설계를 입증한 것은 아니라고 명시했다.</p>
+  <p>OpenAI는 이 능력 분포를 '들쭉날쭉한 역량 경계(jagged capability frontier)'라고 표현했다. 모티프를 만족하는 구조를 새로 만드는 과제에서는 전용 모델을 앞섰지만, 단백질 전체 구조를 정확히 예측하는 과제에서는 전용 모델에 한참 뒤진다.</p>
+
+  <h3><span class="marker">/</span>왜 중요한가</h3>
+  <p>지금 당장 확인된 것은 '표적에 붙는 단백질 설계라는 구조 생성 문제를 범용 모델이 어느 정도 풀 수 있다'는 수준이다. 약이 되려면 결합 다음에 특이성(엉뚱한 단백질에 붙지 않는지), 안정성, 실제로 신호를 막거나 세포를 죽이는 활성, 면역원성, 약동학이 모두 확인돼야 하는데 이번 발표에는 그 어느 것도 없다. 결합 자체는 신약개발의 출발점이지 결과가 아니다.</p>
+  <p>그래도 의미가 있는 지점은 파이프라인 구성의 변화다. 전용 모델은 단백질 구조 데이터만 보고 학습해 데이터가 적은 영역(RNA, 저분자, 특이한 접힘)으로 넓히기 어려운데, 범용 모델이 추론과 코드로 같은 일을 한다면 그 확장이 재학습 없이 가능할 수 있다. OpenAI는 다음 목표로 더 어려운 표적, 결합을 넘어선 기능, RNA·저분자 설계를 들었다.</p>
+  <p>생물보안 쪽 함의도 따라온다. OpenAI는 단백질 설계를 돕는 능력이 오용될 수 있다는 점을 인정하고 자사 대비 프레임워크(Preparedness Framework)를 근거로 들었다. 다만 이번 발표에서 어떤 접근 통제가 실제로 적용됐는지는 보도된 내용만으로는 확인되지 않는다.</p>
+
+  <div class="callout yellow">
+    <span class="ico">⚠️</span>
+    <div class="body">
+      <p><b>짚어둘 점</b> — ① 전부 OpenAI 자체 실험이고 웻랩도 OpenAI 파트너 연구소가 했다. 심사 전 프리프린트이며 외부 기관이 재현한 결과는 없다. ② 10.9%라는 적중률은 비교 대상이 모호하다. RFdiffusion 원 논문이 보고한 적중률이 더 높았고, 적중률은 후보를 얼마나 깐깐하게 걸렀는지와 '결합'을 어떻게 정의했는지에 따라 크게 달라진다 — 숫자만 맞붙여 비교할 수 없다. ③ 표적별 편차가 극단적이다. IL-17A는 18개가 붙었지만 TrkA는 1개뿐이다. 설계 개수를 모르면 표적별 적중률도 계산할 수 없는데, 표적별 설계 개수는 공개 보도에 없다. ④ IL-17A·VEGF-A·PD-L1·PD-1·MDM2는 모두 구조와 결합체가 문헌에 많이 쌓인 표적이다. 학습 데이터 오염(contamination)이나 암기 가능성을 배제하기 어렵고, OpenAI도 일부 벤치마크 점수가 그럴 수 있다고 인정했다. ⑤ 좋은 성적을 낸 쪽은 상당 부분 미출시 내부 모델이다. 공개된 GPT-6.2로 같은 결과가 나오는지는 별개 문제다. ⑥ 설계 서열·코드·데이터가 공개됐다는 확인이 없어, 외부 연구실이 같은 설계안을 받아 다시 시험해보기 어렵다. ⑦ 아래 출처의 1차 자료(OpenAI 발표문·프리프린트 PDF)는 이번 회차 작성 과정에서 직접 열어보지 못했다. 수치는 서로 독립된 복수 매체가 동일하게 보도한 값만 실었고, 한 매체만 보도한 결합상수(Kd) 값 등은 싣지 않았다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>알아두면 좋은 용어</h3>
+  <div class="terms">
+    <div class="term">
+      <div class="en">Minibinder</div>
+      <div class="ko">미니바인더 — 특정 표적 단백질의 정해진 부위에 붙도록 설계한 50~80개 아미노산 길이의 작은 단백질. 항체보다 작아 생산이 쉽고 조직 침투가 좋다는 기대로 연구된다.</div>
+    </div>
+    <div class="term">
+      <div class="en">Backbone design</div>
+      <div class="ko">백본 설계 — 아미노산 종류는 정하지 않고 사슬의 3차원 골격 좌표만 먼저 만드는 단계. 그 뒤 서열 설계(inverse folding)로 각 자리에 어떤 아미노산을 넣을지 채운다.</div>
+    </div>
+    <div class="term">
+      <div class="en">RFdiffusion</div>
+      <div class="ko">단백질 구조 데이터로 학습한 확산 모델 기반 설계 도구. 이번 발표에서 비교 기준으로 쓰인 전용 모델이다.</div>
+    </div>
+    <div class="term">
+      <div class="en">TM-score</div>
+      <div class="ko">예측한 단백질 구조가 실제 구조와 얼마나 겹치는지 나타내는 0~1 지표. 0.5 이상이면 같은 접힘으로 본다.</div>
+    </div>
+    <div class="term">
+      <div class="en">VHH</div>
+      <div class="ko">단일도메인 항체(나노바디). 낙타과 항체의 중쇄 가변영역만 떼어낸 작은 항체 조각으로, 안정성이 높아 설계 실험에 자주 쓰인다.</div>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>출처</h3>
+  <div class="src">
+    <div class="item"><a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/">GPT-6 models demonstrate intrinsic protein-design capabilities</a> — OpenAI, 2026년 11월 24일 (1차 출처, 이번 회차에서 직접 열람하지 못함)</div>
+    <div class="item"><a href="https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf">GPT-6 as a Universal Foundation Model for Protein Biology (프리프린트 PDF)</a> — OpenAI, 2026년 11월 24일 (1차 출처, 미열람)</div>
+    <div class="item"><a href="https://letsdatascience.com/news/openai-reports-gpt-6-models-can-design-proteins-with-lab-evi-b0ee33c8">OpenAI Reports GPT-6 Models Can Design Proteins With Lab Evidence of Binding</a> — Let's Data Science, 2026년 11월 24일</div>
+    <div class="item"><a href="https://i10x.ai/news/openai-onava-gpt-6-2-protein-design-lab-binding">OpenAI's GPT-6.2 Designs Proteins That Bind in the Lab, Specialists Still Filter</a> — i10x, 2026년 11월 25일</div>
+    <div class="item"><a href="https://casrai.org/news/openai-gpt-6-protein-design-preprint-wet-lab-binders-2026">OpenAI GPT-6 protein designs: 35 of 322 bind</a> — CASRAI, 2026년 11월 27일</div>
+    <div class="item"><a href="https://theterminal.space/ai/openai-gpt-6-protein-binders-35-of-322-onava">OpenAI GPT-6 protein design: 35 of 322 minibinders bound</a> — The Terminal, 2026년 11월 26일</div>
+  </div>
+</article>
+  <details class="toggle">
+    <summary>지난 회차 71개</summary>
 <article class="entry" id="a71">
   <div class="entry-meta">
     <span class="chip">71회차</span>
@@ -453,8 +539,6 @@
     <div class="item"><a href="https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/">US chip curbs, distillation crackdown threaten Chinese AI model development</a> — Reuters, 2026년 11월 26일</div>
   </div>
 </article>
-  <details class="toggle">
-    <summary>지난 회차 70개</summary>
 <article class="entry" id="a70">
   <div class="entry-meta">
     <span class="chip">70회차</span>
