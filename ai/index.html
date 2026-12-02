@@ -294,6 +294,7 @@
   <!-- INDEX:START — 새 회차는 이 목록 맨 위에 <a> 하나 추가 -->
   <nav class="toc">
     <div class="toc-label">회차</div>
+    <a href="#a76"><span class="n">76회차</span><span class="t">구글 딥마인드, 세포의 약물 반응을 예측하는 공개 모델 '셀젬마' 출시 — 세포 상태 5억 6,400만 개로 학습, 벤치마크 32개 전부에서 집단 평균 기준선을 넘었다고 발표 (구글 자체 평가, 검증 실험은 세포주 단계)</span><span class="gloss">의료 AI · 신약개발</span></a>
     <a href="#a75"><span class="n">75회차</span><span class="t">앤트로픽, 내부 클로드 모델이 찾은 격자 암호 논문 4편과 Lean 형식 증명 공개 — Module-LWE를 준다항식 시간에 푸는 양자 알고리즘 포함, ML-KEM·ML-DSA 실제 파라미터에는 실용성 없음 (저자 명시)</span><span class="gloss">연구 논문 · 암호·보안</span></a>
     <a href="#a74"><span class="n">74회차</span><span class="t">영국 유방암 검진 AI 무작위시험 EDITH, 첫 참가자 모집 시작 — 66만 명·검진센터 약 30곳, 판독 2인 체제와 AI 보조 2개 방식 비교 (결과 공개 시점 미정)</span><span class="gloss">의료 AI · 의료영상·검진</span></a>
     <a href="#a73"><span class="n">73회차</span><span class="t">OpenAI, GPT-6.2 아스트라·솔 출시 — 아스트라 입력 100만 토큰당 8달러(20% 인하), 외부 공개 모델 중 처음으로 'AI 자기개선' 위험 등급 High (벤치마크 대부분 OpenAI 자체 측정)</span><span class="gloss">모델 출시 · 안전성·정렬</span></a>
@@ -373,6 +374,97 @@
   <!-- INDEX:END -->
 
   <!-- ENTRIES:START — 새 회차 <article class="entry">는 이 줄 바로 아래에 -->
+<article class="entry" id="a76">
+  <div class="entry-meta">
+    <span class="chip">76회차</span>
+    <span>2026년 12월 3일</span>
+    <span class="chip type">의료 AI · 신약개발</span>
+  </div>
+
+  <h2 class="headword">구글 딥마인드, 세포의 약물 반응을 예측하는 공개 모델 '셀젬마' 출시 — 세포 상태 5억 6,400만 개로 학습, 벤치마크 32개 전부에서 집단 평균 기준선을 넘었다고 발표 (구글 자체 평가, 검증 실험은 세포주 단계)</h2>
+  <div class="lede">CellGemma: Predicting cell responses to help accelerate cancer research · Google DeepMind 블로그 · 2026년 12월 1일</div>
+
+  <div class="callout blue">
+    <span class="ico">💡</span>
+    <div class="body">
+      <p>구글 딥마인드가 세포에 약물·사이토카인·유전자 변화를 가했을 때 유전자 발현이 어떻게 바뀔지 예측하는 모델 셀젬마(CellGemma)를 아파치 2.0 라이선스로 공개했다. 가중치와 기술 보고서가 함께 나왔고, 구글은 자체 평가에서 벤치마크 32개 전부에서 기존 기준선을 넘은 유일한 모델이라고 밝혔다. 학술 협력기관과 함께 갑상선암 세포주로 예측 일부를 실험실에서 확인했다고 한다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>무슨 일인가</h3>
+  <p>단일세포 전사체(single-cell transcriptomics) 분야에서는 몇 해째 '가상 세포(virtual cell)' 모델, 즉 세포에 어떤 처치를 가했을 때 유전자 발현이 어떻게 변할지 계산으로 예측하는 모델이 쏟아져 나왔다. 그런데 이 분야의 고질적인 문제는 기준선이 너무 세다는 것이다. 어떤 약을 넣든 세포들이 보이는 평균적인 반응(집단 평균, population average)을 그대로 답으로 내놓는 단순한 통계적 기준선이 있는데, 지금까지 나온 모델들이 이걸 이기지 못한다는 비판이 반복돼 왔다. 약을 바꿔도 거의 같은 답을 내놓으면서 상관계수만 높게 나오는 식이다.</p>
+  <p>구글 딥마인드는 12월 1일 블로그를 통해 셀젬마를 공개했다. 공개 범위는 가중치(허깅페이스), 추론용 코랩과 AI 스튜디오 앱, 허깅페이스 스페이스 데모, 그리고 기술 보고서 PDF와 모델 카드다. 라이선스는 아파치 2.0이라고 명시했다. 블로그는 셀젬마가 "집단 평균보다 참된 생물학적 신호를 약 50% 더 많이 포착"하며 "연구에 쓰인 모델 중 벤치마크 평가 32개 전부에서 집단 평균을 넘은 유일한 모델"이라고 적었다. 다만 32개 평가의 구성, 지표, 비교 대상 모델별 점수는 블로그 본문에는 없고 모델 카드와 보고서로 넘겨져 있다. 이번 회차를 쓰면서 이 두 문서는 열어보지 못했으므로, 아래 수치는 모두 구글 블로그 본문에 적힌 것이다.</p>
+
+  <h3><span class="marker">/</span>핵심 내용</h3>
+  <div class="facts">
+    <div class="fact"><span class="k">발표 주체</span><span class="v">구글 딥마인드 (저자: Shekoofeh Azizi, Joelle Barral)</span></div>
+    <div class="fact"><span class="k">무엇을</span><span class="v">세포의 처치 반응 예측 모델 CellGemma — 가중치 공개(open weights)</span></div>
+    <div class="fact"><span class="k">기반 모델</span><span class="v">Gemma 4 <b>E4B</b> 아키텍처, 작년 공개한 27B 모델의 <b>6분의 1</b> 크기 (정확한 파라미터 수는 블로그에 없음)</span></div>
+    <div class="fact"><span class="k">학습 데이터</span><span class="v">세포 상태 <b>5억 6,400만 개</b> 이상 (개별 데이터셋 이름은 블로그에 없음)</span></div>
+    <div class="fact"><span class="k">입력·출력</span><span class="v">세포의 기준 상태 + 처치(약물·사이토카인·CRISPR 유전자 변화·환자 종양 데이터의 실제 치료) → 평균 반응 대비 올라가거나 내려가는 유전자 목록</span></div>
+    <div class="fact"><span class="k">핵심 수치</span><span class="v">집단 평균 대비 생물학적 신호 <b>약 50%</b> 추가 포착, 벤치마크 평가 <b>32개 전부</b>에서 집단 평균 상회 (구글 자체 평가)</span></div>
+    <div class="fact"><span class="k">실험실 검증</span><span class="v">GPNMB 발현이 낮거나 검출되지 않는 <b>갑상선암 세포주</b>에 예측 약물 전처치 → GPNMB CAR-T와 공배양 시 종양세포 제거 (48시간 생세포 형광 현미경)</span></div>
+    <div class="fact"><span class="k">공개 범위·라이선스</span><span class="v">아파치 2.0, 허깅페이스 가중치·스페이스, 코랩·AI 스튜디오, 기술 보고서 PDF</span></div>
+  </div>
+
+  <h3><span class="marker">/</span>어떻게 동작하나</h3>
+  <p>셀젬마는 세포 하나를 '세포 문장(cell sentence)', 즉 그 세포에서 활성화된 유전자들을 순서대로 늘어놓은 문장으로 표현한다. 언어모델이 단어를 토큰으로 쪼개는 것과 같은 방식이지만, 유전자 이름을 글자 단위로 쪼개면 의미가 깨지므로 사람 유전자 약 2만 개에 각각 전용 토큰을 하나씩 배정해 유전자 하나를 통째로 한 단위로 다룬다고 구글은 설명했다.</p>
+  <p>처치 쪽도 단순히 이름만 넣지 않는다. 화학 약물은 분자 구조와 함께, 유전자·사이토카인 표적은 그 주변 단백질 네트워크와 함께 입력된다. 학습 때 본 적 없는 약물이나 표적에도 구조·네트워크 유사성을 통해 일반화하도록 하려는 설계다.</p>
+  <p>출력 쪽 설계가 앞서 말한 기준선 문제와 직결된다. 셀젬마는 처치 후의 발현 프로필 전체를 그대로 내놓는 대신, 예상되는 평균 반응에서 벗어난 부분 — 즉 그 처치 때문에 실제로 달라진 유전자만 — 을 위아래로 추려 내놓는다. 구글은 이 방식이 "처치에 의해 생긴 참된 변화를 분리해 낸다"고 설명한다. 집단 평균이라는 기준선을 모델이 자동으로 따라가 버리는 문제를 출력 형식 자체로 피하려는 접근이다.</p>
+
+  <h3><span class="marker">/</span>왜 중요한가</h3>
+  <p>구글이 블로그에서 가장 강조한 것은 벤치마크 수치보다 실험실 결과다. 문제 설정은 CAR-T 치료의 오래된 한계에서 왔다. CAR-T는 환자의 T세포를 특정 표면 항원을 인식하도록 개조해 집어넣는 치료인데, 종양세포가 그 항원을 적게 발현하거나 아예 발현하지 않으면 T세포가 표적을 찾지 못해 듣지 않는다. 구글과 학술 협력기관이 던진 질문은 "항원이 낮거나 없는 종양세포를 같은 항원을 겨냥한 CAR-T에 듣게 만들 수 있나"였다.</p>
+  <p>표적 항원은 GPNMB였다. 셀젬마로 사람 유전자 약 2만 개의 유전체 전반 스크리닝과 약물 1만 5,000개의 화학 스크리닝을 합쳐 100만 건이 넘는 가상 시뮬레이션을 돌려, 종양세포의 GPNMB 발현을 끌어올릴 방법의 우선순위를 뽑았다. 이후 GPNMB가 낮거나 검출되지 않는 갑상선암 세포주로 확인한 결과, 우선순위에 오른 약물 여러 개가 실제로 종양세포 표면의 GPNMB 단백질 발현을 높였고, 이 약물로 종양세포를 전처치한 뒤 GPNMB CAR-T와 함께 배양하면 종양세포가 제거됐다고 한다. CAR-T만으로는 제거되지 않았다. 구글은 이를 "실험실 수준의 개념 증명(laboratory proof-of-concept)"이라고 표현했다.</p>
+  <p>지금 당장 쓸 수 있는 것과 아직 아닌 것은 꽤 분명히 갈린다. 가중치와 추론 환경은 아파치 2.0으로 오늘부터 받아 쓸 수 있다. 반면 CAR-T 감작(sensitization) 전략은 세포주 단계이고, 구글은 블로그 말미에 소수 연구팀과 협업할 의향을 밝히며 신청 양식을 함께 걸어뒀다.</p>
+
+  <div class="callout yellow">
+    <span class="ico">⚠️</span>
+    <div class="body">
+      <p><b>짚어둘 점</b> — 벤치마크 수치는 전부 구글 자체 평가이고, 블로그에는 비교 대상 모델의 이름도 점수도 없다. "32개 평가 전부에서 집단 평균을 넘은 유일한 모델"이라는 문장에서 평가 32개를 누가 어떻게 골랐는지, 비교에 넣은 모델이 어떤 것들인지가 결론을 좌우하는데 그 내용은 모델 카드와 보고서 PDF에 있다고만 되어 있다(이번 회차에서는 두 문서를 열지 못했다). 기술 보고서는 아카이브(arXiv)나 바이오아카이브(bioRxiv)가 아니라 구글 스토리지에 올린 PDF로, 심사(peer review)를 거치지 않았다.</p>
+      <p>실험실 결과는 더 조심해서 읽어야 한다. (1) 전향적 검증이 아니다 — 암 환자나 동물에서 치료 효과를 본 것이 아니라 갑상선암 세포주 수준의 공배양 실험이다. (2) 외부 기관의 독립 재현이 없다 — 실험은 구글과 이름이 공개되지 않은 학술 협력기관이 함께 했고, 이에 대한 논문이나 프리프린트는 인용돼 있지 않다. (3) 정량적 수치가 없다 — '여러 약물이 GPNMB를 높였다', '종양세포가 제거됐다'는 서술만 있고 약물 이름, 시험한 약물 수 대비 적중 수, 발현 증가 배수, 세포 사멸률 같은 숫자는 블로그에 나오지 않는다. 스크리닝에서 몇 개를 실제로 시험했는지 모르면 적중률을 알 수 없다. (4) 실제 진료 흐름과는 거리가 멀다 — 종양세포를 약물로 미리 전처치해 항원을 올린다는 전략을 사람에게 적용하려면 그 약물의 전신 투여 안전성, 정상 조직의 GPNMB 발현에 미치는 영향(정상 세포까지 CAR-T의 표적이 될 위험), 투여 시점 조율 같은 문제가 전부 남는다.</p>
+      <p>모델 자체의 한계로는, 블로그에 명시된 한계 서술이 없다는 점을 그대로 짚어둘 만하다. 학습 데이터셋 이름이 공개되지 않아 평가에 쓴 데이터와의 중복(데이터 오염, contamination) 여부를 바깥에서 판단할 수 없고, 학습 때 보지 못한 약물·세포 유형에 대한 일반화 성능을 어떤 분할(split)로 측정했는지도 블로그만으로는 알 수 없다. 단일세포 데이터는 측정 기술과 실험실에 따른 배치 효과(batch effect)가 커서, 한 데이터 출처에서 잘 맞는 모델이 다른 기관 데이터에서 그대로 맞지 않는 경우가 흔하다는 점도 염두에 둘 필요가 있다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>알아두면 좋은 용어</h3>
+  <div class="terms">
+    <div class="term">
+      <div class="en">Perturbation prediction</div>
+      <div class="ko">처치 반응 예측 — 세포에 약물·유전자 조작 등을 가했을 때 유전자 발현이 어떻게 변할지 계산으로 미리 맞히는 과제.</div>
+    </div>
+    <div class="term">
+      <div class="en">Population average baseline</div>
+      <div class="ko">집단 평균 기준선 — 처치 종류와 무관하게 세포들의 평균적 반응을 그대로 답으로 내놓는 단순 기준선. 이 분야에서 넘기 어려운 비교 대상으로 지적돼 왔다.</div>
+    </div>
+    <div class="term">
+      <div class="en">Cell sentence</div>
+      <div class="ko">세포 문장 — 한 세포에서 활성화된 유전자를 순서대로 늘어놓아 언어모델이 읽을 수 있는 문장처럼 만든 표현.</div>
+    </div>
+    <div class="term">
+      <div class="en">CAR T-cell therapy</div>
+      <div class="ko">키메라 항원 수용체 T세포 치료 — 환자의 T세포가 특정 표면 항원을 인식하도록 개조해 주입하는 치료. 종양의 항원 발현이 낮으면 효과가 떨어진다.</div>
+    </div>
+    <div class="term">
+      <div class="en">Antigen escape / antigen-low tumor</div>
+      <div class="ko">항원 소실·저발현 종양 — 표적 항원을 잃거나 적게 발현해 CAR-T가 듣지 않게 된 종양. 이번 실험이 겨냥한 문제다.</div>
+    </div>
+    <div class="term">
+      <div class="en">GPNMB</div>
+      <div class="ko">glycoprotein NMB — 여러 고형암에서 발현이 보고된 막단백질로, CAR-T 등의 표적 항원 후보. 이번 실험의 표적이다.</div>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>출처</h3>
+  <div class="src">
+    <div class="item"><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">CellGemma: Predicting cell responses to help accelerate cancer research</a> — Google DeepMind, 2026년 12월 1일 (1차 출처, 본문 확인)</div>
+    <div class="item"><a href="https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf">Predicting Transcriptional Responses to Diverse Perturbations with CellGemma</a> — Google DeepMind 기술 보고서 PDF (원문 미열람, 미심사)</div>
+    <div class="item"><a href="https://gemma.ai/models/cellgemma/model-card/#benchmark-results">CellGemma 모델 카드 — 벤치마크 결과</a> — Google (원문 미열람)</div>
+    <div class="item"><a href="https://huggingface.co/google/cellgemma-e4b">google/cellgemma-e4b</a> — Hugging Face 가중치, 아파치 2.0</div>
+    <div class="item"><a href="https://histalk2.com/2026/12/02/healthcare-ai-news-12-2-26/">Healthcare AI News 12/2/26</a> — HIStalk, 2026년 12월 2일 (보조 출처)</div>
+  </div>
+</article>
+  <details class="toggle">
+    <summary>지난 회차 75개</summary>
 <article class="entry" id="a75">
   <div class="entry-meta">
     <span class="chip">75회차</span>
@@ -460,8 +552,6 @@
     <div class="item"><a href="https://cyberpress.org/claude-ai-nists-quantum-safe-standards/">Claude AI Finds Theoretical Weakness in Cryptography Used by NIST's Quantum-Safe Standards</a> — Cyber Press, 2026년 12월 1일</div>
   </div>
 </article>
-  <details class="toggle">
-    <summary>지난 회차 74개</summary>
 <article class="entry" id="a74">
   <div class="entry-meta">
     <span class="chip">74회차</span>
