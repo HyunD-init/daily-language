@@ -294,6 +294,7 @@
   <!-- INDEX:START — 새 회차는 이 목록 맨 위에 <a> 하나 추가 -->
   <nav class="toc">
     <div class="toc-label">회차</div>
+    <a href="#a77"><span class="n">77회차</span><span class="t">아마존, 첫 자체 오픈웨이트 모델 '에르고(Ergo)' 공개 — 총 1.1조·토큰당 활성 550억 파라미터 MoE, 베드록 입력 100만 토큰당 1달러·출력 3달러 (성능 수치는 아마존 자체 평가, 최신 폐쇄형 모델엔 뒤진다고 인정)</span><span class="gloss">오픈소스 · 모델 출시</span></a>
     <a href="#a76"><span class="n">76회차</span><span class="t">구글 딥마인드, 세포의 약물 반응을 예측하는 공개 모델 '셀젬마' 출시 — 세포 상태 5억 6,400만 개로 학습, 벤치마크 32개 전부에서 집단 평균 기준선을 넘었다고 발표 (구글 자체 평가, 검증 실험은 세포주 단계)</span><span class="gloss">의료 AI · 신약개발</span></a>
     <a href="#a75"><span class="n">75회차</span><span class="t">앤트로픽, 내부 클로드 모델이 찾은 격자 암호 논문 4편과 Lean 형식 증명 공개 — Module-LWE를 준다항식 시간에 푸는 양자 알고리즘 포함, ML-KEM·ML-DSA 실제 파라미터에는 실용성 없음 (저자 명시)</span><span class="gloss">연구 논문 · 암호·보안</span></a>
     <a href="#a74"><span class="n">74회차</span><span class="t">영국 유방암 검진 AI 무작위시험 EDITH, 첫 참가자 모집 시작 — 66만 명·검진센터 약 30곳, 판독 2인 체제와 AI 보조 2개 방식 비교 (결과 공개 시점 미정)</span><span class="gloss">의료 AI · 의료영상·검진</span></a>
@@ -374,6 +375,95 @@
   <!-- INDEX:END -->
 
   <!-- ENTRIES:START — 새 회차 <article class="entry">는 이 줄 바로 아래에 -->
+<article class="entry" id="a77">
+  <div class="entry-meta">
+    <span class="chip">77회차</span>
+    <span>2026년 12월 4일</span>
+    <span class="chip type">오픈소스 · 모델 출시</span>
+  </div>
+
+  <h2 class="headword">아마존, 첫 자체 오픈웨이트 모델 '에르고(Ergo)' 공개 — 총 1.1조·토큰당 활성 550억 파라미터 MoE, 베드록 입력 100만 토큰당 1달러·출력 3달러 (성능 수치는 아마존 자체 평가, 최신 폐쇄형 모델엔 뒤진다고 인정)</h2>
+  <div class="lede">Introducing Amazon Ergo · Amazon (AWS re:Invent) · 2026년 12월 1일</div>
+
+  <div class="callout blue">
+    <span class="ico">💡</span>
+    <div class="body">
+      <p>아마존이 처음으로 직접 개발한 모델의 가중치를 내려받을 수 있게 공개했다. 코딩과 오래 걸리는 에이전트 작업을 겨냥한 1.1조 파라미터 전문가 혼합(MoE) 모델로, 상업적 사용·수정·재배포를 허용하는 자체 라이선스가 붙었다. 아마존은 미국산 오픈웨이트 모델 중 코딩 벤치마크 7개 모두 1위라고 밝혔지만, 수치는 전부 자체 측정이고 OpenAI·앤트로픽의 최신 모델에는 못 미친다고 스스로 말했다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>무슨 일인가</h3>
+  <p>아마존은 지금까지 자체 모델로 노바(Nova) 계열을 냈지만 가중치는 공개하지 않고 자사 클라우드 베드록(Bedrock)에서만 API로 팔았다. 오픈웨이트(open-weight), 즉 누구나 모델 파일을 내려받아 자기 서버에서 돌릴 수 있는 모델 분야는 그동안 메타의 라마, 그리고 딥시크·큐원·키미 같은 중국 모델이 주도해 왔다. 미국 기업 고객 사이에서는 "중국산이 아닌, 자기 인프라에서 돌릴 수 있는 쓸 만한 모델"에 대한 수요가 계속 있었다.</p>
+  <p>AWS는 12월 1일 라스베이거스 re:Invent 기조연설에서 에르고를 발표했다. 아마존 발표문에 따르면 가중치는 허깅페이스에 올라갔고 vLLM·SGLang용 컨테이너가 함께 제공되며, 베드록·세이지메이커와 자사 코딩 도구 키로(Kiro)에서도 바로 쓸 수 있다. 테크크런치는 아마존이 이 모델을 기업이 자기 프롬프트와 데이터 — 이른바 '컨텍스트 배출물(context exhaust)' — 를 모델 제공사에 넘기지 않고 지킬 수 있는 미국산 대안으로 내세웠다고 정리했다.</p>
+
+  <h3><span class="marker">/</span>핵심 내용</h3>
+  <div class="facts">
+    <div class="fact"><span class="k">발표 주체</span><span class="v">아마존(AWS)</span></div>
+    <div class="fact"><span class="k">무엇을</span><span class="v">Amazon Ergo — 코딩·장기 에이전트 작업용 오픈웨이트 언어모델</span></div>
+    <div class="fact"><span class="k">구조·크기</span><span class="v">전문가 혼합(MoE) 트랜스포머, 총 <b>1.1조</b> 파라미터 중 토큰당 <b>550억</b>만 사용 (컨텍스트 길이는 확인한 자료에 없음)</span></div>
+    <div class="fact"><span class="k">벤치마크 주장</span><span class="v">아마존이 보고한 코딩 벤치마크 <b>7개 전부</b>에서 미국산 오픈웨이트 1위, 비교한 전체 오픈웨이트 중 1~2위. 비공개 내부 평가에서 GPT-5.5·Opus 4.8(이전 세대 폐쇄형)보다 높다고 주장</span></div>
+    <div class="fact"><span class="k">작업 단위 비용</span><span class="v">AI SWE 평가에서 과제당 평균 <b>14.3분·1.41달러</b> — 키미 K3.1 Pro보다 50% 빠르고 약 10% 저렴 (아마존 측정)</span></div>
+    <div class="fact"><span class="k">가격</span><span class="v">베드록 입력 100만 토큰당 <b>1달러</b>, 출력 <b>3달러</b> (AWS는 할인가가 아니라고 언급)</span></div>
+    <div class="fact"><span class="k">속도</span><span class="v">트레이니엄3에서 초당 출력 토큰 <b>400개 이상</b>, SRAM 칩을 더한 트레이니엄3SR '터보 모드'에서 <b>2,200개</b> (터보는 제한 프리뷰, 가격 미정)</span></div>
+    <div class="fact"><span class="k">공개 범위·라이선스</span><span class="v">'Amazon Ergo Open-Weights License' — 무료, 실행·미세조정·수정·재배포·상업 제품 탑재 허용, 단 이용 정책(acceptable use policy) 준수 조건</span></div>
+  </div>
+
+  <h3><span class="marker">/</span>어떻게 동작하나</h3>
+  <p>전문가 혼합(Mixture of Experts, MoE)은 모델 안에 '전문가'라 불리는 하위 신경망을 여러 개 두고, 토큰마다 라우터가 그중 일부만 골라 계산하는 구조다. 에르고는 전체 1.1조 파라미터를 저장하지만 토큰 하나를 처리할 때는 550억 개만 쓴다. 그래서 지식 용량은 큰 모델에 가깝게 유지하면서 토큰당 연산량은 550억짜리 밀집(dense) 모델 수준으로 줄인다. 대신 1.1조 파라미터 전부를 메모리에 올려야 하므로, 내려받아 직접 돌리려면 여러 장의 고성능 가속기가 필요하다.</p>
+  <p>아마존 발표문에 따르면 사전학습(pretraining)은 AWS의 대형 GPU 클러스터에서, 사후학습(post-training)은 트레이니엄을 포함한 여러 가속기에서 했다. 학습 인프라는 11개월 만에 처음부터 새로 만들었고, 사전학습 동안 손실 급등(loss spike) 없이 장비 가동 대비 유효 학습 비율(goodput) 96%를 기록했다고 밝혔다. 또 모델이 읽는 문서 안에 심어진 악성 지시, 즉 프롬프트 주입(prompt injection)에 저항하도록 학습했다고 했다.</p>
+  <p>속도 수치는 하드웨어와 묶여 있다. 초당 2,200토큰은 트레이니엄3에 SRAM 기반 칩을 더한 새 시스템 트레이니엄3SR에서 나온 것이다. AWS의 매트 우드는 긱와이어에 에르고가 다른 하드웨어에서도 돌아가지만 "일반 GPU에서 그 속도는 나오지 않는다"고 말했다.</p>
+
+  <h3><span class="marker">/</span>왜 중요한가</h3>
+  <p>지금 당장 바뀌는 것은 선택지다. 미국 대형 클라우드 기업이 1조 파라미터급 모델 가중치를 상업 이용 가능한 조건으로 푼 것은 이번이 처음이다. 규제나 보안 때문에 데이터를 외부 API로 보내기 어려운 기업, 혹은 중국산 모델 사용을 꺼리는 공공기관에는 자체 서버에 올릴 수 있는 미국산 후보가 하나 늘었다. 베드록에서 쓰면 출력 100만 토큰당 3달러로, 이 아카이브에서 다룬 최상위 폐쇄형 모델(입력만 100만 토큰당 8달러)보다 훨씬 싸다.</p>
+  <p>더 큰 맥락에서는 클라우드 사업자의 전략 변화로 읽힌다. 아마존은 그동안 앤트로픽·OpenAI 모델을 베드록에서 중개하는 역할에 무게를 뒀는데, 자체 칩(트레이니엄3SR)에 최적화된 자체 모델을 공짜 가중치로 풀어 '가장 빨리·싸게 돌리는 곳은 AWS'라는 구도를 만들려 한다. 터보 모드와 트레이니엄3SR이 아직 제한 프리뷰라는 점에서, 속도 이점은 아직 예고 단계에 가깝다.</p>
+
+  <div class="callout yellow">
+    <span class="ico">⚠️</span>
+    <div class="body">
+      <p><b>짚어둘 점</b> — 성능 수치는 전부 아마존 자체 측정이다. 발표문은 벤치마크 이름(DeepSWE, AutomationBench-AA, Terminal-Bench Science 0.1, AI SWE 등)과 순위는 적었지만, 이번에 확인한 발표문 본문에서는 벤치마크별 점수를 찾지 못했다. "이전 세대 폐쇄형 모델보다 낫다"는 근거인 내부 평가 데이터셋은 공개되지 않아 바깥에서 재현할 수 없다. 아마존은 평가 데이터를 학습 데이터와 중복 제거했고 AI 코딩 에이전트가 널리 쓰이기 전 시점의 코드를 썼다며 데이터 오염(contamination) 문제를 언급했지만, 이 역시 검증할 방법이 없다. 독립 기관의 평가는 아직 보이지 않는다.</p>
+      <p>AWS 스스로도 에르고가 OpenAI·앤트로픽의 최신 모델에는 뒤진다고 인정했다(긱와이어가 전한 기조연설 발언). 즉 '오픈웨이트 중 상위권'이지 프런티어 모델은 아니다. 비교 대상으로 계속 등장하는 키미 K3.1 Pro 대비로도 '1위 또는 2위'라고 표현해, 모든 항목에서 앞서는 것은 아니다.</p>
+      <p>'오픈'의 범위도 따져봐야 한다. 가중치만 공개됐고 학습 데이터와 학습 코드는 공개되지 않았다. 라이선스는 아파치·MIT 같은 표준 오픈소스 라이선스가 아니라 아마존 자체 라이선스이며, 이용 정책 위반 시 사용권이 어떻게 되는지 등 세부 조항은 이번에 원문을 읽지 못했다. 테크크런치는 '데이터 보호'라는 명분이 자사 클라우드를 파는 데 유리한 마케팅이라는 점도 짚었다. 안전성 평가는 외부 전문 업체와 사이버 공격·CBRN(화학·생물·방사능·핵)·통제 상실·유해 조작 항목을 시험했다고 했지만, 결과를 담을 'Frontier Model Safety Report'는 아직 나오지 않았다. 가중치를 직접 받아 쓰는 경우 안전장치는 사용자 책임이라고 아마존은 명시했다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>알아두면 좋은 용어</h3>
+  <div class="terms">
+    <div class="term">
+      <div class="en">Open-weight model</div>
+      <div class="ko">오픈웨이트 모델 — 학습된 모델 파일(가중치)을 내려받아 직접 실행·수정할 수 있게 공개한 모델. 학습 데이터·코드까지 공개하는 '오픈소스'와는 구분된다.</div>
+    </div>
+    <div class="term">
+      <div class="en">Mixture of Experts (MoE)</div>
+      <div class="ko">전문가 혼합 — 여러 하위 신경망 중 토큰마다 일부만 골라 계산하는 구조. 전체 크기에 비해 계산량이 적다.</div>
+    </div>
+    <div class="term">
+      <div class="en">Active parameters</div>
+      <div class="ko">활성 파라미터 — MoE 모델이 토큰 하나를 처리할 때 실제로 쓰는 파라미터 수. 에르고는 550억 개.</div>
+    </div>
+    <div class="term">
+      <div class="en">Context exhaust</div>
+      <div class="ko">컨텍스트 배출물 — 기업이 모델에 넣는 프롬프트·문서·작업 기록. 모델 제공사가 이를 다른 용도로 쓸 수 있다는 우려에서 나온 표현.</div>
+    </div>
+    <div class="term">
+      <div class="en">Trainium3 / Trainium3SR</div>
+      <div class="ko">아마존이 자체 설계한 AI 가속기. 3SR은 SRAM 기반 칩을 더해 추론 속도를 높인 시스템으로, 현재 제한 프리뷰.</div>
+    </div>
+    <div class="term">
+      <div class="en">Goodput</div>
+      <div class="ko">유효 처리율 — 장비 가동 시간 중 장애·재시작 손실을 빼고 실제 학습에 쓰인 비율.</div>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>출처</h3>
+  <div class="src">
+    <div class="item"><a href="https://www.aboutamazon.com/amazon-ergo">Introducing Amazon Ergo</a> — Amazon, 2026년 12월 1일 (1차 출처, 본문 확인)</div>
+    <div class="item"><a href="https://huggingface.co/Amazon-FMR/Ergo">Amazon-FMR/Ergo</a> — Hugging Face 가중치·모델 카드 (원문 미열람)</div>
+    <div class="item"><a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'</a> — TechCrunch, 2026년 12월 1일</div>
+    <div class="item"><a href="https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/">Amazon shifts AI strategy with new open-weights Ergo model and faster Trainium3SR system</a> — GeekWire, 2026년 12월 1일</div>
+  </div>
+</article>
+  <details class="toggle">
+    <summary>지난 회차 76개</summary>
 <article class="entry" id="a76">
   <div class="entry-meta">
     <span class="chip">76회차</span>
@@ -463,8 +553,6 @@
     <div class="item"><a href="https://histalk2.com/2026/12/02/healthcare-ai-news-12-2-26/">Healthcare AI News 12/2/26</a> — HIStalk, 2026년 12월 2일 (보조 출처)</div>
   </div>
 </article>
-  <details class="toggle">
-    <summary>지난 회차 75개</summary>
 <article class="entry" id="a75">
   <div class="entry-meta">
     <span class="chip">75회차</span>
