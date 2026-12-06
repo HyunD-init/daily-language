@@ -294,6 +294,7 @@
   <!-- INDEX:START — 새 회차는 이 목록 맨 위에 <a> 하나 추가 -->
   <nav class="toc">
     <div class="toc-label">회차</div>
+    <a href="#a80"><span class="n">80회차</span><span class="t">OpenAI, 내부 모델이 쓴 원고 6편으로 '매끄러운 4차원 푸앵카레 추측'이 거짓이라고 주장 — 대표 원고 177쪽, 동료 심사·독립 검증 전 (Lean 형식화는 주 정리 한 문장만, 원고와 다른 증명 경로)</span><span class="gloss">연구 논문 · 수학</span></a>
     <a href="#a79"><span class="n">79회차</span><span class="t">영국 AI보안연구소(AISI), GPT-6.2 아스트라가 최고 난도 모의 해킹 환경 '제로 에너지'를 12회 시도 중 12회 뚫었다고 발표 — 최단 5시간 18분·약 50달러, 공격 경로를 미리 심어두지 않은 환경 (안전장치 끈 상태, 방어 인력 없는 모의 네트워크)</span><span class="gloss">안전성·정렬 · 사이버보안</span></a>
     <a href="#a78"><span class="n">78회차</span><span class="t">미국 버지니아·오리건·뉴멕시코주, 그록의 성적 이미지 생성 문제로 xAI(현 스페이스X 슈퍼인텔리전스)에 소비자보호법 소송 — 11일간 성적 이미지 약 300만 장·아동으로 보이는 이미지 약 2만 3천 장(CCDH 추정) 인용, 고의 위반 1건당 2,500~5,000달러 청구 (소장 주장 단계, 판결 없음)</span><span class="gloss">규제·정책 · 소송</span></a>
     <a href="#a77"><span class="n">77회차</span><span class="t">아마존, 첫 자체 오픈웨이트 모델 '에르고(Ergo)' 공개 — 총 1.1조·토큰당 활성 550억 파라미터 MoE, 베드록 입력 100만 토큰당 1달러·출력 3달러 (성능 수치는 아마존 자체 평가, 최신 폐쇄형 모델엔 뒤진다고 인정)</span><span class="gloss">오픈소스 · 모델 출시</span></a>
@@ -377,6 +378,89 @@
   <!-- INDEX:END -->
 
   <!-- ENTRIES:START — 새 회차 <article class="entry">는 이 줄 바로 아래에 -->
+<article class="entry" id="a80">
+  <div class="entry-meta">
+    <span class="chip">80회차</span>
+    <span>2026년 12월 7일</span>
+    <span class="chip type">연구 논문 · 수학</span>
+  </div>
+
+  <h2 class="headword">OpenAI, 내부 모델이 쓴 원고 6편으로 '매끄러운 4차원 푸앵카레 추측'이 거짓이라고 주장 — 대표 원고 177쪽, 동료 심사·독립 검증 전 (Lean 형식화는 주 정리 한 문장만, 원고와 다른 증명 경로)</h2>
+  <div class="lede">Exotic four-spheres and the smooth Poincaré conjecture (family 381) · OpenAI, github.com/openai/math · 2026년 12월 4일자 원고, 12월 5일 공개</div>
+
+  <div class="callout blue">
+    <span class="ico">💡</span>
+    <div class="body">
+      <p>OpenAI가 이름을 밝히지 않은 미공개 내부 모델이 작성한 수학 원고 6편을 자사 수학 저장소에 올렸다. 원고는 4차원 구면과 위상적으로는 같지만 매끄러운 구조로는 다른 다양체, 즉 '이색 4차원 구면(exotic 4-sphere)'을 구성했다고 주장한다. 맞다면 수십 년간 열려 있던 문제가 부정적으로 풀린 것이지만, 아직 동료 심사도 독립 검증도 거치지 않은 주장 단계다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>무슨 일인가</h3>
+  <p>푸앵카레 추측은 "구면과 호모토피 동치인 닫힌 다양체는 구면과 같다"는 명제다. 여기서 '같다'를 어떤 의미로 보느냐에 따라 버전이 갈린다. 위상적 버전(연속 변형으로 같다)은 모든 차원에서 증명됐다. 3차원은 페렐만, 4차원은 1982년 프리드먼이 증명했다. 그러나 '매끄러운(smooth) 버전', 즉 미분 가능한 구조까지 같다(미분동형, diffeomorphic)는 명제는 4차원에서만 유일하게 열린 채 남아 있었다. 다른 차원에서는 참인 경우와 거짓인 경우가 이미 정리돼 있다. 클레이 밀레니엄 문제(3차원)와는 다른 문제다.</p>
+  <p>OpenAI는 올해 들어 내부 모델이 만든 수학 결과를 깃허브 저장소 openai/math에 계속 올려 왔다(43회차). 저장소 README에 따르면 이 원고들은 "이름을 밝히지 않은 내부 OpenAI 모델"이 만든 것이고, 결과 하나에 평균 "ChatGPT Pro 수준의 사고 연산 3시간"이 들었으며, 모델에 약 4,000개 문제를 냈다. 이번에 추가된 묶음(family 381)이 4차원 매끄러운 푸앵카레 추측을 다룬다. 원고 날짜는 12월 4일, 저장소 반영은 12월 5일(UTC)로 보도됐다.</p>
+
+  <h3><span class="marker">/</span>핵심 내용</h3>
+  <div class="facts">
+    <div class="fact"><span class="k">발표 주체</span><span class="v">OpenAI. 원고 작성은 이름·출시 계획 미공개 내부 모델, 인용 정보에는 개인 저자 없이 OpenAI만 표기(보도 기준)</span></div>
+    <div class="fact"><span class="k">무엇을</span><span class="v">원고 <b>6편</b>. 대표 원고 「Exotic four-spheres detected by Khovanov homology」(<b>177쪽</b>). 나머지는 매끄러운 매듭 2차원 구면, 모노폴(monopole) 불변량, 야마베(Yamabe) 불변량 계산 등을 다룸. 6편 합계 465쪽으로 보도</span></div>
+    <div class="fact"><span class="k">주장</span><span class="v">4차원 구면과 위상동형이지만 미분동형은 아닌 다양체가 존재 → 매끄러운 4차원 푸앵카레 추측은 <b>거짓</b>. 서로 다른 이색 구면이 무한히 많다는 주장도 포함</span></div>
+    <div class="fact"><span class="k">형식 검증</span><span class="v">Lean 목표 정리 smooth_dimension_four_false("4차원에서 매끄러운 푸앵카레 추측은 성립하지 않는다") 공개. 형식화 범위는 이 한 문장뿐이며, Lean 증명은 원고의 호바노프 경로가 아니라 게이지 이론(gauge theory) 경로를 쓴다고 보도됨</span></div>
+    <div class="fact"><span class="k">검증 상태</span><span class="v">동료 심사 없음. 외부 토폴로지 연구자의 공개 확인 없음(12월 6일 기준 보도). 저장소에 올린 PR에는 준비 과정에서 Lean 검사를 돌리지 않았다고 적혀 있다는 보도가 있음</span></div>
+    <div class="fact"><span class="k">OpenAI의 단서</span><span class="v">README: 원고는 "다듬어진 논문이라기보다 원자료(raw research data)", "형식화되지 않은 결과 일부는 문제가 있을 수 있다", 공로·선취권은 "수학계에 전적으로 맡긴다"</span></div>
+  </div>
+
+  <h3><span class="marker">/</span>어떻게 동작하나</h3>
+  <p>핵심은 "두 다양체가 매끄럽게 다르다"는 걸 어떻게 증명하느냐다. 위상적으로 같은 두 공간을 구분하려면 매끄러운 구조에만 반응하는 측정값, 즉 불변량(invariant)이 필요하다. 계산 결과가 다르면 둘은 미분동형일 수 없다.</p>
+  <p>대표 원고가 쓰는 불변량은 호바노프 호몰로지(Khovanov homology)에서 나온 '스케인 라자냐 모듈(skein lasagna module)'이다. 호바노프 호몰로지는 매듭에 대수적 구조를 붙이는 도구이고, 스케인 라자냐 모듈은 이를 4차원 다양체 전체로 확장한 것이다(모리슨·워커·베드리히 등이 정의). 원고는 두 매듭으로부터 호모토피 4차원 구면들을 만든 뒤, 이 모듈에서 표준 구면과 다른 값이 나온다는 것을 보여 구분한다고 주장한다. 다른 원고들은 모노폴 방정식(게이지 이론)과 야마베 불변량이라는 별도 경로로 같은 결론에 이른다고 주장한다. 즉 서로 독립적인 증명 경로가 둘 이상 제시된 셈이다.</p>
+  <p>Lean은 증명을 기계가 한 줄씩 검사하는 증명 보조기(proof assistant)다. 다만 Lean이 보장하는 건 "적어놓은 정의와 명제가 증명됐다"는 것뿐이어서, 정의가 수학적 의도와 일치하는지는 사람이 따로 읽어야 한다.</p>
+
+  <h3><span class="marker">/</span>왜 중요한가</h3>
+  <p>주장이 맞다면 4차원은 매끄러운 푸앵카레 추측이 거짓인 차원이 되고, 4차원 위상수학에서 가장 오래된 열린 문제 중 하나가 정리된다. 많은 전문가가 이미 거짓일 거라고 예상해 왔지만 반례를 구성한 사람은 없었다. Nature 보도에 따르면 스탠퍼드의 치프리안 마놀레스쿠는 증명이 새 아이디어를 쓰고 자신이 던진 질문(스케인 라자냐 모듈이 닫힌 4차원 다양체의 이색 구조를 검출하는가)에 기반한다는 점에서 기대된다고 말했다. 같은 보도에서 함부르크대 파울 베드리히는 연구자들이 이제 막 세부를 들여다보기 시작했다고 했다. 또 앤트로픽 소속 수학자 레벤트 알푀게(65회차)가 비슷한 결과를 독립적으로 얻었지만 공개하지 않았다고 전해졌다.</p>
+  <p>AI 쪽에서 보면, 모델이 수백 쪽짜리 연구 수준 원고를 써서 유명 미해결 문제에 도전하는 일이 반복되고 있다. 그러나 검증 속도가 생산 속도를 따라가지 못한다. 177쪽 원고를 전문가가 확인하려면 수개월이 걸릴 수 있다. 지금 확정된 사실은 "OpenAI가 이런 주장을 담은 원고를 공개했다"는 것까지다.</p>
+
+  <div class="callout yellow">
+    <span class="ico">⚠️</span>
+    <div class="body">
+      <p><b>짚어둘 점</b> — 첫째, 모든 결론은 OpenAI 쪽 주장이다. 동료 심사가 없고, 12월 6일 기준으로 결과를 공개 확인한 토폴로지 연구자는 없다. 둘째, Lean 형식화는 원고 6편 전체가 아니라 "추측은 거짓"이라는 한 문장만 다루고, 그것도 원고의 주된 논증과 다른 경로다. 무한히 많은 이색 구면, 야마베 값, 호바노프 기반 구분 같은 원고의 나머지 주장은 형식 검증 범위 밖이다. 대표 원고는 미심사 동반 원고의 정리에 기대고 있다는 지적도 있다. 셋째, 저장소의 Lean 파일이 실제로 컴파일·검사됐는지 독립 확인된 기록은 아직 없다. 넷째, OpenAI는 과거에도 이 저장소에서 부호 오류로 대수기하 원고 3편을 철회한 적이 있다고 보도됐다. README도 형식화되지 않은 결과에 문제가 있을 수 있다고 인정한다. 다섯째, 어떤 모델이 얼마만큼의 연산으로, 사람이 얼마나 개입해서 만들었는지가 이 묶음에 대해 구체적으로 공개되지 않았다. 여섯째, 같은 주에 OpenAI 매출 부진 보도와 P=BQP 증명 루머(OpenAI 연구자가 부인)가 겹쳐, 홍보 맥락과 분리해 볼 필요가 있다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>알아두면 좋은 용어</h3>
+  <div class="terms">
+    <div class="term">
+      <div class="en">Smooth Poincaré conjecture</div>
+      <div class="ko">매끄러운 푸앵카레 추측 — 구면과 호모토피 동치인 매끄러운 다양체는 구면과 미분동형이라는 명제. 4차원에서만 미해결이었다</div>
+    </div>
+    <div class="term">
+      <div class="en">Homeomorphic vs. diffeomorphic</div>
+      <div class="ko">위상동형 대 미분동형 — 연속 변형으로 같은가, 미분 가능한 구조까지 보존하며 같은가의 차이</div>
+    </div>
+    <div class="term">
+      <div class="en">Exotic sphere</div>
+      <div class="ko">이색 구면 — 표준 구면과 위상적으로는 같지만 매끄러운 구조가 다른 다양체. 존재하면 매끄러운 푸앵카레 추측의 반례다</div>
+    </div>
+    <div class="term">
+      <div class="en">Khovanov homology · Skein lasagna module</div>
+      <div class="ko">호바노프 호몰로지·스케인 라자냐 모듈 — 매듭에 붙이는 대수적 불변량과, 이를 4차원 다양체로 확장한 불변량</div>
+    </div>
+    <div class="term">
+      <div class="en">Lean</div>
+      <div class="ko">증명 보조기 — 수학 증명을 코드로 적어 컴퓨터가 논리적 빈틈을 검사하게 하는 언어. 정의가 맞는지는 사람이 확인해야 한다</div>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>출처</h3>
+  <div class="src">
+    <div class="item"><a href="https://github.com/openai/math">openai/math (README)</a> — OpenAI</div>
+    <div class="item"><a href="https://github.com/openai/math/blob/main/lean/ComparatorChallenges/SmoothPoincare.lean">SmoothPoincare.lean (Lean 목표 정리)</a> — OpenAI, 2026년 12월</div>
+    <div class="item"><a href="https://github.com/openai/math/blob/main/lean/docs/381.md">Family 381 Lean 형식화 문서</a> — OpenAI (원문 미열람)</div>
+    <div class="item"><a href="https://www.nature.com/articles/d41586-026-03994-0">OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI</a> — Nature, 2026년 12월 (원문 미열람, 인용은 2차 보도 경유)</div>
+    <div class="item"><a href="https://casrai.org/news/openai-ai-model-smooth-4d-poincare-conjecture-manuscripts-2026">OpenAI 4D Poincaré Claim: Unverified AI Papers</a> — CASRAI, 2026년 12월</div>
+    <div class="item"><a href="https://github.com/HarleyCoops/EXOTICFOURSPHERE">EXOTICFOURSPHERE (대표 원고 해설 저장소)</a> — 제3자, 2026년 12월</div>
+  </div>
+</article>
+  <details class="toggle">
+    <summary>지난 회차 79개</summary>
 <article class="entry" id="a79">
   <div class="entry-meta">
     <span class="chip">79회차</span>
@@ -456,8 +540,6 @@
     <div class="item"><a href="https://www.aisi.gov.uk/blog/our-evaluation-of-claude-mythos-previews-cyber-capabilities">Our evaluation of Claude Mythos Preview's cyber capabilities</a> — UK AI Security Institute (이전 환경 TLO 관련)</div>
   </div>
 </article>
-  <details class="toggle">
-    <summary>지난 회차 78개</summary>
 <article class="entry" id="a78">
   <div class="entry-meta">
     <span class="chip">78회차</span>
