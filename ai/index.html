@@ -294,6 +294,7 @@
   <!-- INDEX:START — 새 회차는 이 목록 맨 위에 <a> 하나 추가 -->
   <nav class="toc">
     <div class="toc-label">회차</div>
+    <a href="#a81"><span class="n">81회차</span><span class="t">케임브리지대 연구진, 비조영 CT에서 신장암을 찾는 AI 'RADAR' 발표 — 요크셔 신장 검진 시험 약 4,000명 영상에서 확진 신장암 13건 모두 검출 (특이도 수치는 발표문에 없음, 시험 종료 후 영상에 적용한 결과)</span><span class="gloss">의료 AI · 의료영상·검진</span></a>
     <a href="#a80"><span class="n">80회차</span><span class="t">OpenAI, 내부 모델이 쓴 원고 6편으로 '매끄러운 4차원 푸앵카레 추측'이 거짓이라고 주장 — 대표 원고 177쪽, 동료 심사·독립 검증 전 (Lean 형식화는 주 정리 한 문장만, 원고와 다른 증명 경로)</span><span class="gloss">연구 논문 · 수학</span></a>
     <a href="#a79"><span class="n">79회차</span><span class="t">영국 AI보안연구소(AISI), GPT-6.2 아스트라가 최고 난도 모의 해킹 환경 '제로 에너지'를 12회 시도 중 12회 뚫었다고 발표 — 최단 5시간 18분·약 50달러, 공격 경로를 미리 심어두지 않은 환경 (안전장치 끈 상태, 방어 인력 없는 모의 네트워크)</span><span class="gloss">안전성·정렬 · 사이버보안</span></a>
     <a href="#a78"><span class="n">78회차</span><span class="t">미국 버지니아·오리건·뉴멕시코주, 그록의 성적 이미지 생성 문제로 xAI(현 스페이스X 슈퍼인텔리전스)에 소비자보호법 소송 — 11일간 성적 이미지 약 300만 장·아동으로 보이는 이미지 약 2만 3천 장(CCDH 추정) 인용, 고의 위반 1건당 2,500~5,000달러 청구 (소장 주장 단계, 판결 없음)</span><span class="gloss">규제·정책 · 소송</span></a>
@@ -378,6 +379,87 @@
   <!-- INDEX:END -->
 
   <!-- ENTRIES:START — 새 회차 <article class="entry">는 이 줄 바로 아래에 -->
+<article class="entry" id="a81">
+  <div class="entry-meta">
+    <span class="chip">81회차</span>
+    <span>2026년 12월 8일</span>
+    <span class="chip type">의료 AI · 의료영상·검진</span>
+  </div>
+
+  <h2 class="headword">케임브리지대 연구진, 비조영 CT에서 신장암을 찾는 AI 'RADAR' 발표 — 요크셔 신장 검진 시험 약 4,000명 영상에서 확진 신장암 13건 모두 검출 (특이도 수치는 발표문에 없음, 시험 종료 후 영상에 적용한 결과)</h2>
+  <div class="lede">Deep learning for kidney cancer screening using non-contrast computed tomography · McGough WC 외, 케임브리지대 조기암연구소(Early Cancer Institute) · Nature Health, 2026년 12월 4일</div>
+
+  <div class="callout blue">
+    <span class="ico">💡</span>
+    <div class="body">
+      <p>케임브리지대 연구진이 조영제 없이 찍은 CT에서 신장암 의심 병변을 찾는 딥러닝 모델 RADAR를 Nature Health에 발표했다. 대학 발표문에 따르면, 폐암 검진에 신장 CT를 덧붙인 요크셔 신장 검진 시험(약 4,000명) 영상에 적용했을 때 확진 신장암 13건을 모두 표시했다. 다만 이미 끝난 시험의 영상에 사후 적용한 결과이고, 연구진도 "일상적으로 쓰려면 검증이 더 필요하다"고 밝혔다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>무슨 일인가</h3>
+  <p>신장암은 초기에 증상이 거의 없다. 케임브리지대 발표문은 초기 신장암의 약 10건 중 9건이 무증상이라는 추정을 인용한다. 유방촬영술이나 대장암 검진 같은 표준 검진법이 없고, 믿을 만한 혈액·소변 검사도 없다. 그래서 영국에서는 이미 저선량 CT로 폐암 검진을 받는 사람에게 복부 비조영 CT를 짧게 추가해 신장암까지 보자는 연구가 진행돼 왔다. 그중 하나가 요크셔 신장 검진 시험(Yorkshire Kidney Screening Trial, YKST)이다.</p>
+  <p>문제는 판독 부담이다. 비조영 CT에서는 신장 종양과 정상 조직의 대비가 약해서, 검진 대상 전원의 영상을 영상의학과 전문의가 꼼꼼히 봐야 한다. 이번 연구는 AI가 먼저 걸러 의심 영상만 전문의에게 보내는 방식이 가능한지를 본 것이다. 논문은 2026년 12월 4일 Nature Health에 실렸다. 모델의 공개 여부나 규제 승인 상태는 발표문에 나오지 않는다.</p>
+
+  <h3><span class="marker">/</span>핵심 내용</h3>
+  <div class="facts">
+    <div class="fact"><span class="k">발표 주체</span><span class="v">케임브리지대 조기암연구소(Early Cancer Institute), 영국 암연구소(CRUK) 케임브리지 센터·애든브룩스 병원 연구진</span></div>
+    <div class="fact"><span class="k">무엇을</span><span class="v">RADAR(RAdiological Domain-Adaptive Recognition) — 비조영 CT에서 신장 부위를 분석해 의심 병변이 종양일 확률을 매기는 딥러닝 모델</span></div>
+    <div class="fact"><span class="k">학습 데이터</span><span class="v">같은 환자의 <b>조영 CT·비조영 CT 쌍 1,300건</b> (데이터 출처 기관은 발표문에 없음)</span></div>
+    <div class="fact"><span class="k">적용 대상</span><span class="v">요크셔 신장 검진 시험 참가자 <b>약 4,000명</b>의 영상. 이 중 확진 신장암 13명, 양성 종양 5건, 추가 평가가 필요했던 병변 8건</span></div>
+    <div class="fact"><span class="k">핵심 수치</span><span class="v">확진 신장암 <b>13건 중 13건</b> 표시, 양성 종양 5건 모두 표시, 추적 필요 병변 <b>8건 중 4건</b> 표시(놓친 4건은 모두 18mm 이하). 원래 시험 판독에서 놓쳤다가 나중에 발견된 2.3cm 종괴도 표시</span></div>
+    <div class="fact"><span class="k">시뮬레이션</span><span class="v">전원 전문의 판독 vs AI가 표시한 영상만 판독하는 가상 검진 경로 비교 — 검진 비용 <b>약 44%</b>, 추가 검사로 인한 방사선 노출 <b>약 29%</b> 감소 추정</span></div>
+    <div class="fact"><span class="k">연구비</span><span class="v">YKST는 요크셔 암연구재단(Yorkshire Cancer Research), AI 연구는 CRUK·국제조기암발견연맹·마크 재단·NIHR 케임브리지 BRC</span></div>
+  </div>
+
+  <h3><span class="marker">/</span>어떻게 동작하나</h3>
+  <p>조영 CT는 정맥으로 조영제를 넣어 혈관이 풍부한 종양이 하얗게 도드라지게 찍는다. 비조영 CT는 조영제 없이 찍으므로 빠르고 신장 기능 걱정이 없지만, 종양과 정상 신실질의 밀도 차이가 작아 사람 눈으로도 잡기 어렵다. 연구진은 같은 환자의 조영 CT와 비조영 CT를 짝지어 학습시켰다. 조영 CT에서 잘 보이는 병변 정보를 기준 삼아, 비조영 영상에서도 그 병변을 알아보도록 가르친 셈이다. 이름의 '도메인 적응(domain adaptation)'은 한 종류의 데이터(조영 CT)에서 배운 것을 조건이 다른 데이터(비조영 CT)에 옮겨 쓰는 기법을 가리킨다.</p>
+  <p>새 영상이 들어오면 모델은 신장 부위를 분석해 의심 병변이 종양일 확률을 낸다. 확률이 정해진 기준(임계값, threshold)을 넘는 영상만 표시하고, 이 표시된 영상만 전문의가 보는 '분류(triage)' 도구로 쓰는 것이 연구진이 상정한 용도다. 발표문은 모델을 "높은 정확도 수준"에서 운용해 오경보가 적을 것이라고 설명하지만, 그 수준이 구체적으로 얼마인지는 밝히지 않았다.</p>
+
+  <h3><span class="marker">/</span>왜 중요한가</h3>
+  <p>검진에서는 민감도(있는 암을 놓치지 않는 비율)와 함께, 판독 인력과 비용을 얼마나 감당할 수 있느냐가 도입 여부를 가른다. 폐암 검진 CT에 신장 영상을 붙이는 방식은 이미 찍는 김에 추가하는 것이라 촬영 부담은 작지만, 판독 부담이 그만큼 늘어난다. AI가 대부분의 정상 영상을 걸러준다면 신장암 검진을 별도 프로그램 없이 기존 폐암 검진에 얹을 수 있다는 것이 연구진의 주장이다. 케임브리지대 그랜트 스튜어트 교수는 "AI를 분류 도구로 쓰면 의사가 암이 의심되는 영상에 집중할 수 있다"고 말했다.</p>
+  <p>지금 확인된 것은 학습 데이터와 다른 실제 검진 집단의 영상에서도 확진 암을 하나도 놓치지 않았다는 점이다. 비용 44%·방사선 29% 감소는 컴퓨터 시뮬레이션으로 낸 추정이며, 실제 검진 프로그램에서 측정한 값이 아니다. 진료 현장에서 쓰이는 단계는 아니다.</p>
+
+  <div class="callout yellow">
+    <span class="ico">⚠️</span>
+    <div class="body">
+      <p><b>짚어둘 점</b> — ① <b>표본이 작다.</b> 확진 암이 13건뿐이라 '13건 중 13건'은 민감도 100%를 뜻하지만, 이 정도 건수로는 신뢰구간이 넓다. 같은 결과에서도 실제 민감도가 70%대일 가능성을 통계적으로 배제하기 어렵다. ② <b>특이도·양성예측도가 발표문에 없다.</b> 약 4,000명 중 AI가 몇 명을 표시했는지, 즉 오경보가 몇 건이었는지가 나와 있지 않다. 검진 도구의 쓸모는 이 숫자에 크게 좌우되므로 논문 본문 확인이 필요하다(이번 정리에서는 논문 본문을 직접 열람하지 못해 대학 발표문 수치만 썼다). ③ <b>전향적 검증이 아니다.</b> 이미 끝난 시험의 영상에 모델을 사후 적용한 결과로 보이며, AI 판단에 따라 실제 진료가 바뀐 환자는 없다. 실제 검진 흐름에 넣었을 때 판독의가 AI 표시를 어떻게 받아들이는지, 놓친 사례가 어떻게 처리되는지는 아직 모른다. ④ <b>작은 병변에 약하다.</b> 추적 필요 병변 8건 중 놓친 4건이 모두 18mm 이하였다. 작은 신장 종괴 상당수는 천천히 자라지만, 조기 발견이 목적인 검진에서는 짚어야 할 대목이다. ⑤ <b>외부 재현이 없다.</b> 같은 연구진이 영국 한 지역 시험 데이터로 평가했고, 다른 국가·다른 CT 장비에서의 성능은 발표문에 없다. ⑥ <b>시뮬레이션 수치</b>인 비용·방사선 감소는 가정에 따라 달라진다. ⑦ 규제 승인 상태와 상용화 계획은 밝혀지지 않았다. 연구진 스스로 "일상적으로 쓰려면 검증이 더 필요하다"고 했다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>알아두면 좋은 용어</h3>
+  <div class="terms">
+    <div class="term">
+      <div class="en">Non-contrast CT (비조영 CT)</div>
+      <div class="ko">조영제를 주사하지 않고 찍는 CT. 빠르고 조영제 부작용 걱정이 없지만 연부조직 대비가 낮아 종양 구분이 어렵다.</div>
+    </div>
+    <div class="term">
+      <div class="en">Domain adaptation (도메인 적응)</div>
+      <div class="ko">한 조건의 데이터(예: 조영 CT)로 배운 모델을 조건이 다른 데이터(예: 비조영 CT)에서도 잘 작동하게 만드는 기계학습 기법.</div>
+    </div>
+    <div class="term">
+      <div class="en">Triage (분류)</div>
+      <div class="ko">AI가 먼저 영상을 걸러 의심 사례만 사람 판독으로 넘기는 방식. 판독량을 줄이지만, AI가 놓친 건은 사람도 보지 못하게 된다.</div>
+    </div>
+    <div class="term">
+      <div class="en">Sensitivity / Specificity (민감도 / 특이도)</div>
+      <div class="ko">민감도는 실제 환자 중 양성으로 잡아낸 비율, 특이도는 실제 정상인 중 음성으로 판정한 비율. 검진에서는 둘을 함께 봐야 오경보 부담을 알 수 있다.</div>
+    </div>
+    <div class="term">
+      <div class="en">Retrospective validation (후향적 검증)</div>
+      <div class="ko">이미 확보된 과거 데이터에 모델을 적용해 성능을 보는 검증. 실제 진료에 투입해 결과를 보는 전향적(prospective) 검증보다 근거 수준이 낮다.</div>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>출처</h3>
+  <div class="src">
+    <div class="item"><a href="https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial">AI tool detects all confirmed kidney cancers in real-world UK cancer screening trial</a> — 케임브리지대 공식 발표문, 2026년 12월 4일</div>
+    <div class="item"><a href="https://www.nature.com/articles/s44360-026-00223-w">Deep learning for kidney cancer screening using non-contrast computed tomography</a> — McGough WC 외, Nature Health, 2026년 12월 4일 (원문 미열람)</div>
+    <div class="item"><a href="https://www.eurekalert.org/news-releases/1153831">EurekAlert 배포 보도자료</a> — 케임브리지대, 2026년 12월 4일</div>
+    <div class="item"><a href="https://news-medical.net/news/20261204/AI-tool-detects-every-case-of-kidney-cancer-from-CT-scans.aspx">AI tool detects every case of kidney cancer from CT scans</a> — News-Medical, 2026년 12월 4일</div>
+  </div>
+</article>
+  <details class="toggle">
+    <summary>지난 회차 80개</summary>
 <article class="entry" id="a80">
   <div class="entry-meta">
     <span class="chip">80회차</span>
@@ -459,8 +541,6 @@
     <div class="item"><a href="https://github.com/HarleyCoops/EXOTICFOURSPHERE">EXOTICFOURSPHERE (대표 원고 해설 저장소)</a> — 제3자, 2026년 12월</div>
   </div>
 </article>
-  <details class="toggle">
-    <summary>지난 회차 79개</summary>
 <article class="entry" id="a79">
   <div class="entry-meta">
     <span class="chip">79회차</span>
