@@ -294,6 +294,7 @@
   <!-- INDEX:START — 새 회차는 이 목록 맨 위에 <a> 하나 추가 -->
   <nav class="toc">
     <div class="toc-label">회차</div>
+    <a href="#a82"><span class="n">82회차</span><span class="t">미국 NSA, 국가안보시스템에 양자내성암호(PQC) 전환 "즉시 가속" 권고 — NSA·CISA·ONCD "미국 AI 기업들이 일부 암호에 영향 주는 발견 공개", 9개 기술기업 지지 성명 (회사명·발견 내용 비공개, 정부는 "즉각적·광범위한 위협 아님")</span><span class="gloss">규제·정책 · 암호·보안</span></a>
     <a href="#a81"><span class="n">81회차</span><span class="t">케임브리지대 연구진, 비조영 CT에서 신장암을 찾는 AI 'RADAR' 발표 — 요크셔 신장 검진 시험 약 4,000명 영상에서 확진 신장암 13건 모두 검출 (특이도 수치는 발표문에 없음, 시험 종료 후 영상에 적용한 결과)</span><span class="gloss">의료 AI · 의료영상·검진</span></a>
     <a href="#a80"><span class="n">80회차</span><span class="t">OpenAI, 내부 모델이 쓴 원고 6편으로 '매끄러운 4차원 푸앵카레 추측'이 거짓이라고 주장 — 대표 원고 177쪽, 동료 심사·독립 검증 전 (Lean 형식화는 주 정리 한 문장만, 원고와 다른 증명 경로)</span><span class="gloss">연구 논문 · 수학</span></a>
     <a href="#a79"><span class="n">79회차</span><span class="t">영국 AI보안연구소(AISI), GPT-6.2 아스트라가 최고 난도 모의 해킹 환경 '제로 에너지'를 12회 시도 중 12회 뚫었다고 발표 — 최단 5시간 18분·약 50달러, 공격 경로를 미리 심어두지 않은 환경 (안전장치 끈 상태, 방어 인력 없는 모의 네트워크)</span><span class="gloss">안전성·정렬 · 사이버보안</span></a>
@@ -379,6 +380,100 @@
   <!-- INDEX:END -->
 
   <!-- ENTRIES:START — 새 회차 <article class="entry">는 이 줄 바로 아래에 -->
+<article class="entry" id="a82">
+  <div class="entry-meta">
+    <span class="chip">82회차</span>
+    <span>2026년 12월 9일</span>
+    <span class="chip type">규제·정책 · 암호·보안</span>
+  </div>
+
+  <h2 class="headword">미국 NSA, 국가안보시스템에 양자내성암호(PQC) 전환을 "즉시 가속"하라고 권고 — 같은 날 NSA·CISA·ONCD는 "미국 AI 기업들이 현재 쓰이는 일부 암호에 영향을 주는 발견을 공개했다"고 밝혔고, 아마존·앤트로픽·애플·구글·OpenAI 등 9개사가 지지 성명 (회사명·발견 내용은 비공개)</h2>
+  <div class="lede">NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems · 미국 국가안보국(NSA) · 2026년 12월 2일 / Joint statement on transition to post-quantum cryptography · 9개 기술기업 · 2026년 12월 2일</div>
+
+  <div class="callout blue">
+    <span class="ico">💡</span>
+    <div class="body">
+      <p>NSA가 국가안보시스템(NSS) 운영자·납품업체에 양자내성암호(post-quantum cryptography, PQC)로의 전환을 "즉시 가속하라"는 권고를 냈다. 같은 날 NSA·CISA·백악관 국가사이버국장실(ONCD)은 "미국의 SI 기업들이 현재 쓰이는 일부 암호의 보안에 영향을 주는 발견을 공개했다"면서도 "즉각적이고 광범위한 위협은 아니다"라고 평가했다.</p>
+      <p>몇 시간 뒤 아마존·앤트로픽·애플·클라우드플레어·구글·메타·마이크로소프트·OpenAI·오라클 9개사가 정부 지침을 "강력히 지지한다"는 공동 성명을 냈다. 어떤 회사가 무엇을 발견했는지는 정부도 기업도 밝히지 않았다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>무슨 일인가</h3>
+  <p>지금 인터넷의 키 교환과 전자서명 대부분은 RSA와 타원곡선 암호(elliptic curve cryptography, ECC)에 기대고 있다. 충분히 큰 양자 컴퓨터가 나오면 둘 다 깨질 수 있어서, 미국 NIST는 2024년 8월 양자 컴퓨터로도 풀기 어렵다고 보는 새 알고리즘 표준 FIPS 203·204·205를 확정했고, NSA는 국가안보시스템용 알고리즘 묶음 CNSA 2.0을 정해 단계적 전환 일정을 운영해 왔다(Network World·Breaking Defense 배경 설명 기준). 이번 권고는 그 일정과 별개로 "지금 당장 속도를 내라"는 신호를 보낸 것이다.</p>
+  <p>시점이 문제를 키웠다. 이틀 전인 11월 30일 앤트로픽은 내부 클로드 모델이 찾았다는 격자(lattice) 암호 논문 4편을 공개했고(이 아카이브 75회차), 그 전부터 "AI 회사가 암호를 깼다"는 소문이 돌았다. NSA의 보도자료는 "프런티어 SI 기업들이 최근의 발견을 책임 있게 공개하기 위해 미국 정부와 협의해 왔다"고 적었고, 3자 공동 성명은 "미국 SI 기업들이 현재 쓰이는 일부 암호의 보안에 영향을 주는 발견을 공개했다"고 했다(Breaking Defense 인용). 여기서 'SI'가 무엇의 약자인지는 성명에 정의되지 않았다. NSA는 회사 이름도, 영향을 받는 알고리즘도 밝히지 않았고, 이 경고가 앤트로픽의 11월 30일 논문과 관련 있는지도 말하지 않았다(Network World).</p>
+  <p>Breaking Defense에 따르면 앤트로픽은 "PQC 알고리즘에 대한 이론적 공격만 연구했다"고 밝혔다. 기업 공동 성명은 OpenAI·앤트로픽 등 각사 사이트에 같은 문안으로 올라왔는데, 미국 정부 지침을 지지하고 "인터넷 전반에 이 변화를 구현하도록 기관과 정부를 돕겠다"는 내용뿐이고, 공개된 발견에 대해서는 한 마디도 없다.</p>
+
+  <h3><span class="marker">/</span>핵심 내용</h3>
+  <div class="facts">
+    <div class="fact"><span class="k">발표 주체</span><span class="v">NSA(권고문), NSA·CISA·ONCD(3자 공동 성명), 기술기업 9곳(지지 성명)</span></div>
+    <div class="fact"><span class="k">적용 대상</span><span class="v">국가안보시스템(NSS) 소유자·운영자·납품업체. 일반 기업·개인에게는 구속력 없는 권고</span></div>
+    <div class="fact"><span class="k">NSA가 우선하라는 것</span><span class="v">① 공개키 알고리즘·전자서명·펌웨어 검증까지 암호 의존성 목록 작성 ② 양자내성 펌웨어 서명과 하드웨어 신뢰 기점(root of trust) 우선 ③ 조달 요건에 CNSA 2.0 명시 ④ 배치된 장비는 필요하면 하드웨어 교체까지 포함한 전환 계획 ⑤ 암호 민첩성(crypto agility) 확보. 절차는 "목록 작성 → 위험 평가 → 분류·이행" 3단계(NSA 보도자료 재게재본 기준)</span></div>
+    <div class="fact"><span class="k">목록에서 표시할 것</span><span class="v">권고문은 ECDH·ECDSA용 <b>P-384·P-521이 아닌 타원곡선</b>과 EdDSA를 표시하라고 했다(Network World 인용). 웹에서 가장 흔한 P-256·X25519·Ed25519가 여기 들어간다</span></div>
+    <div class="fact"><span class="k">기한</span><span class="v">새 권고에는 "즉시" 외에 날짜가 없다. 기존 일정으로는 신규 조달 2027년부터 CNSA 2.0 준수, 국가안보시스템 전체 양자내성 목표 2035년이 보도됐다(Breaking Defense·Network World 배경 설명, NSA 원문 미열람)</span></div>
+    <div class="fact"><span class="k">정부의 위협 평가</span><span class="v">"최근의 SI 발전은 그 암호에 즉각적이고 광범위한 위협이 되지 않는다"는 것이 "해당 기술기업들과 협의한" 현재 평가(3자 공동 성명, Breaking Defense 인용)</span></div>
+    <div class="fact"><span class="k">기업 성명 서명사</span><span class="v">아마존, 앤트로픽, 애플, 클라우드플레어, 구글, 메타, 마이크로소프트, OpenAI, 오라클 <b>9곳</b>(OpenAI 게시본 기준. Breaking Defense 기사 목록에는 메타가 빠져 있다). 구체적 알고리즘·기한 약속은 없다</span></div>
+  </div>
+
+  <h3><span class="marker">/</span>어떻게 동작하나</h3>
+  <p>공개키 암호는 "한쪽 방향은 쉽고 반대 방향은 어려운" 수학 문제에 기댄다. RSA는 큰 수의 소인수분해, 타원곡선 암호는 타원곡선 위의 이산로그 문제가 어렵다는 가정에 기댄다. 1994년에 나온 쇼어 알고리즘(Shor's algorithm)은 양자 컴퓨터가 이 두 문제를 빠르게 풀 수 있음을 보였는데, 이를 실제로 돌릴 만한 양자 컴퓨터는 아직 없다. 그래서 지금까지의 PQC 전환은 "언젠가 올 위협"과 "지금 수집해 두고 나중에 해독(harvest now, decrypt later)"하는 공격에 대비하는 장기 사업이었다.</p>
+  <p>이번 권고가 눈길을 끈 지점은 양자 컴퓨터가 아니라 '일반 컴퓨터로 되는 공격'의 가능성이 거론됐다는 점이다. 암호학자 필리포 발소르다(Filippo Valsorda)는 P-384·P-521 외의 곡선을 표시하라는 문구가 256비트 곡선들을 겨냥한 것으로 읽힌다며, AI 기업들이 "아마 기존 컴퓨터에서 작동하는 공격을 공개했을 것"이라고 추정했다(Network World 인용). 반면 전 NSA 사이버보안국장 롭 조이스(Rob Joyce)는 "RSA는 깨지지 않았다. 타원곡선 암호도 여전히 견고하다"며 이번 권고를 "전략적 소집령이지 전술적 비상사태가 아니다"라고 했다(Breaking Defense 인용). 정부는 어느 해석도 확인하지 않았다.</p>
+  <p>앤트로픽의 11월 30일 논문은 ML-KEM·ML-DSA가 기대는 격자 문제(Module-LWE)에 대한 양자 알고리즘이었고, 저자 스스로 "실제 파라미터에는 실용적이지 않다"고 적었다. 이번 NSA 권고는 반대로 격자 기반 CNSA 2.0으로 옮기라는 내용이라, 적어도 정부가 격자 암호 자체를 위험하다고 보지는 않는다는 점이 드러난다.</p>
+
+  <h3><span class="marker">/</span>왜 중요한가</h3>
+  <p>AI 모델이 찾은 암호학적 결과가 실제 정부 보안 정책의 일정에 영향을 준 것으로 보이는 첫 공개 사례다. 다만 "AI가 찾았다"는 연결은 정부 문서에 직접 적혀 있지 않고, 'SI 기업'의 발견이라는 표현과 시점에서 추론된 것이다.</p>
+  <p>당장 바뀌는 것은 미국 국가안보시스템의 우선순위다. 일반 웹과 기업 시스템에서는 클라우드플레어 CEO 매튜 프린스가 "브리핑을 받았다… 아직 세부 내용을 다 말할 수는 없다"며 RSA·타원곡선을 쓰는 모든 것을 점검 대상으로 가정하라고 했다(Breaking Defense 인용). 브라우저·TLS·코드 서명·의료기기 펌웨어처럼 수명이 긴 장비는 교체에 수년이 걸리므로, 이번 권고가 실제 일정을 앞당길지는 각 기관의 후속 조치를 봐야 한다.</p>
+
+  <div class="callout yellow">
+    <span class="ico">⚠️</span>
+    <div class="body">
+      <p><b>짚어둘 점</b> — ① 핵심 사실이 비공개다. 어느 회사가 무엇을 발견했는지, 어떤 알고리즘이 얼마나 약해졌는지 정부도 기업도 밝히지 않아 독립 검증이 불가능하다. 모질라는 공동 성명에 서명하지 않았고 무엇이 발견됐는지 통보받지 못했다고 했다(Forbes 보도).</p>
+      <p>② 정부 평가는 "즉각적이고 광범위한 위협은 아니다"이다. "즉시 전환" 권고와 함께 읽으면 긴급도가 모호하고, 전문가 해석도 갈린다(발소르다: 256비트 곡선 약화 가능성 / 조이스: RSA·ECC 견고).</p>
+      <p>③ 'AI가 암호를 깼다'는 식의 보도는 근거보다 앞서 있다. NSA 문서에는 AI가 발견했다는 문장이 없고, 앤트로픽은 이론적 공격만 연구했다고 했다. 이번 주 비트코인 2년 내 최저치 같은 시장 반응도 확인된 사실이 아니라 불확실성에 대한 반응이다.</p>
+      <p>④ 기업 공동 성명은 구체적 약속이 없는 지지 표명이다. 서명사 다수가 PQC 전환 제품·서비스를 파는 쪽이라는 이해관계도 있다.</p>
+      <p>⑤ 이 글은 NSA 권고문 PDF와 3자 성명 원문을 직접 열람하지 못했고, NSA 보도자료 재게재본(Soldier Systems)과 OpenAI 게시 공동 성명, 그리고 원문을 인용한 Breaking Defense·Network World 보도에 기댔다. 2027·2035년 일정은 보도의 배경 설명이다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>알아두면 좋은 용어</h3>
+  <div class="terms">
+    <div class="term">
+      <div class="en">Post-Quantum Cryptography (PQC)</div>
+      <div class="ko">양자내성암호. 양자 컴퓨터로도 풀기 어렵다고 보는 수학 문제(주로 격자)에 기반한 공개키 암호. NIST 표준은 ML-KEM(FIPS 203)·ML-DSA(FIPS 204)·SLH-DSA(FIPS 205)</div>
+    </div>
+    <div class="term">
+      <div class="en">CNSA 2.0</div>
+      <div class="ko">NSA가 국가안보시스템에 쓰도록 정한 상용 알고리즘 묶음(Commercial National Security Algorithm Suite) 2.0판. 양자내성 알고리즘으로의 전환 일정을 담고 있다</div>
+    </div>
+    <div class="term">
+      <div class="en">National Security Systems (NSS)</div>
+      <div class="ko">국가안보시스템. 정보·군 지휘통제·무기체계 등 미국 법이 정한 안보용 정보시스템. NSA 권고가 직접 적용되는 범위</div>
+    </div>
+    <div class="term">
+      <div class="en">Elliptic Curve Cryptography (ECC) · P-256 / X25519</div>
+      <div class="ko">타원곡선 암호. 짧은 키로 높은 보안을 내 웹 TLS·메신저·코드 서명에 널리 쓰인다. P-256·X25519는 256비트 곡선으로 가장 흔한 선택지</div>
+    </div>
+    <div class="term">
+      <div class="en">Harvest now, decrypt later</div>
+      <div class="ko">지금 암호화된 통신을 수집해 저장해 두었다가 나중에 해독 기술이 생기면 푸는 공격. 오래 비밀이어야 하는 정보(의료·안보)가 PQC 전환을 서두르는 이유</div>
+    </div>
+    <div class="term">
+      <div class="en">Crypto agility</div>
+      <div class="ko">암호 민첩성. 시스템을 다시 설계하지 않고도 쓰는 암호 알고리즘을 바꿀 수 있게 만들어 두는 설계 원칙</div>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>출처</h3>
+  <div class="src">
+    <div class="item"><a href="https://openai.com/index/joint-statement-post-quantum-cryptography/">Joint statement on transition to post-quantum cryptography</a> — 아마존·앤트로픽·애플·클라우드플레어·구글·메타·마이크로소프트·OpenAI·오라클 (OpenAI 게시), 2026년 12월 2일</div>
+    <div class="item"><a href="https://soldiersystems.net/2026/12/04/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-national-security-systems/">NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems</a> — NSA 보도자료 재게재(Soldier Systems), 2026년 12월 4일</div>
+    <div class="item"><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/">Joint Statement from ONCD, NSA, and CISA on Recent Advances in Cryptographic and Cybersecurity Capabilities</a> — NSA·CISA·ONCD, 2026년 12월 2일 (원문 미열람, 보도 인용 기준)</div>
+    <div class="item"><a href="https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/">NSA urges immediate shift to post-quantum encryption for national security systems</a> — Breaking Defense, 2026년 12월 2일(12월 3일 갱신)</div>
+    <div class="item"><a href="https://www.networkworld.com/article/4256431/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs-2.html">NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs</a> — Network World, 2026년 12월 3일</div>
+    <div class="item"><a href="https://www.forbes.com/sites/gabrielalinzainescu/2026/12/06/post-quantum-cryptography-gets-an-ai-deadline-from-nsa-and-big-tech/">Post-Quantum Cryptography Gets An AI Deadline From NSA And Big Tech</a> — Forbes, 2026년 12월 6일</div>
+  </div>
+</article>
+  <details class="toggle">
+    <summary>지난 회차 81개</summary>
 <article class="entry" id="a81">
   <div class="entry-meta">
     <span class="chip">81회차</span>
@@ -458,8 +553,6 @@
     <div class="item"><a href="https://news-medical.net/news/20261204/AI-tool-detects-every-case-of-kidney-cancer-from-CT-scans.aspx">AI tool detects every case of kidney cancer from CT scans</a> — News-Medical, 2026년 12월 4일</div>
   </div>
 </article>
-  <details class="toggle">
-    <summary>지난 회차 80개</summary>
 <article class="entry" id="a80">
   <div class="entry-meta">
     <span class="chip">80회차</span>
