@@ -292,6 +292,7 @@
   <div class="page-sub">모델·연구·제품·정책, 그날 가장 화제가 된 것 하나 · 하루 5분</div>
 
   <!-- INDEX:START — 새 회차는 이 목록 맨 위에 <a> 하나 추가 -->
+    <a href="#a83"><span class="n">83회차</span><span class="t">구글, 의료용 공개 모델 'MedGemma 2' 출시 — 26B MoE(토큰당 4B 활성)·온디바이스 E4B 두 종, FHIR·SQL 조회와 도구 호출 학습 (성능 수치는 기반 모델 Gemma 4 대비 구글 자체 평가)</span><span class="gloss">의료 AI · 오픈소스</span></a>
   <nav class="toc">
     <div class="toc-label">회차</div>
     <a href="#a82"><span class="n">82회차</span><span class="t">미국 NSA, 국가안보시스템에 양자내성암호(PQC) 전환 "즉시 가속" 권고 — NSA·CISA·ONCD "미국 AI 기업들이 일부 암호에 영향 주는 발견 공개", 9개 기술기업 지지 성명 (회사명·발견 내용 비공개, 정부는 "즉각적·광범위한 위협 아님")</span><span class="gloss">규제·정책 · 암호·보안</span></a>
@@ -380,6 +381,91 @@
   <!-- INDEX:END -->
 
   <!-- ENTRIES:START — 새 회차 <article class="entry">는 이 줄 바로 아래에 -->
+<article class="entry" id="a83">
+  <div class="entry-meta">
+    <span class="chip">83회차</span>
+    <span>2026년 12월 10일</span>
+    <span class="chip type">의료 AI · 오픈소스</span>
+  </div>
+
+  <h2 class="headword">구글, 의료용 공개 모델 'MedGemma 2' 출시 — 26B MoE(토큰당 4B 활성)·온디바이스 E4B 두 종, FHIR·SQL 조회와 도구 호출 학습 (성능 수치는 기반 모델 Gemma 4 대비 구글 자체 평가)</h2>
+  <div class="lede">Introducing MedGemma 2: our most capable open model for health AI developers · Google Research / Google · 2026년 12월 3일</div>
+
+  <div class="callout blue">
+    <span class="ico">💡</span>
+    <div class="body">
+      <p>구글이 Gemma 4를 바탕으로 의료 데이터에 추가 학습한 공개 가중치(open-weight) 모델 MedGemma 2를 내놨다. 1세대가 질문에 답하는 수준이었다면, 이번에는 전자의무기록(EHR)을 직접 조회하는 쿼리를 쓰고 외부 도구를 호출하며 근거 문헌을 인용하도록 학습했다고 구글은 밝혔다. 공개 수치는 모두 기반 모델 Gemma 4 대비 상대 개선율이고, 임상 검증 결과는 없다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>무슨 일인가</h3>
+  <p>MedGemma는 구글이 2025년부터 '헬스 AI 개발자 기반(Health AI Developer Foundations, HAI-DEF)'이라는 이름으로 배포해 온 의료 특화 공개 모델이다. 병원·스타트업·연구자가 내려받아 자기 데이터로 미세조정(fine-tuning)한 뒤 제품을 만드는 '재료' 역할을 한다. 구글에 따르면 이전 세대 MedGemma는 6만 명 이상이 1,000만 회 넘게 내려받았고, 파생 모델 1,000개 이상, 인용 논문 2,000편 이상이 나왔다.</p>
+  <p>12월 3일 구글 리서치 블로그와 구글 공식 블로그에 동시에 발표됐다. 가중치는 같은 날부터 Hugging Face에서 받을 수 있고, llama.cpp·Ollama·MLX 같은 로컬 실행 도구와 구글 클라우드 Model Garden에서도 제공된다. 별도의 기술 보고서(technical report)나 arXiv 논문은 함께 나오지 않았고, 세부 사항은 모델 카드로 안내한다. 헬스케어 다이브(Healthcare Dive)는 구글이 지난달 병원용 에이전트 '제미나이 포 헬스케어'를 낸 데 이어 의료 분야를 넓히는 흐름으로 보도했다.</p>
+
+  <h3><span class="marker">/</span>핵심 내용</h3>
+  <div class="facts">
+    <div class="fact"><span class="k">발표 주체</span><span class="v">구글 리서치·구글 헬스</span></div>
+    <div class="fact"><span class="k">모델</span><span class="v"><b>MedGemma 2 26B MoE</b> — 총 260억 파라미터 중 토큰당 40억만 쓰는 전문가 혼합(MoE) 구조, 16비트 기준 약 58GB, 80GB급 GPU 한 장<br><b>MedGemma 2 E4B</b> — '실효 40억 파라미터' 소형 모델, 16비트 약 18GB(24GB GPU·맥북), 4비트 혼합 정밀도판 약 4~5GB로 스마트폰 실행</span></div>
+    <div class="fact"><span class="k">입출력</span><span class="v">텍스트·2D 의료영상·FHIR 기록 입력, 텍스트 출력. 진료 음성은 E4B가 직접 받거나 별도 음성인식 모델 MedASR을 거친다. CT·MRI 같은 구체적 영상 종류는 발표문에 명시되지 않았다</span></div>
+    <div class="fact"><span class="k">새 기능</span><span class="v">도구 호출(tool calling), EHR 조회용 SQL·FHIR 쿼리 생성, 파이썬 코드 작성, 주어진 참고문헌 구절 인용(grounding)</span></div>
+    <div class="fact"><span class="k">벤치마크</span><span class="v">모두 Gemma 4 대비 상대 개선율(구글 측정)<br>· MedAgentBench(가상 FHIR EHR에서 다단계 작업): 26B <b>+6%</b>, E4B <b>+9%</b><br>· AgentEHR(SQL 기반 EHR) F1: 26B <b>+31%</b>, E4B <b>2.5배 이상</b><br>· MedCalc-Bench-Verified(임상 계산): 26B <b>+10%</b>, E4B <b>+56%</b><br>· 구글 내부 근거 기반 임상 QA: 26B <b>+5%</b>, E4B <b>+11%</b></span></div>
+    <div class="fact"><span class="k">공개 범위</span><span class="v">가중치 공개(Hugging Face 등). 이용은 HAI-DEF 이용약관·금지 용도 정책을 따른다 — 상업적 이용 조건은 발표문에 명시되지 않았다</span></div>
+  </div>
+
+  <h3><span class="marker">/</span>어떻게 동작하나</h3>
+  <p>바탕은 범용 공개 모델 Gemma 4이고, 여기에 공개·비공개 비식별 의료 데이터를 섞어 추가 학습했다고 구글은 밝혔다. 26B 모델이 쓰는 전문가 혼합(Mixture-of-Experts, MoE)은 모델 안에 여러 하위 신경망('전문가')을 두고 토큰마다 일부만 골라 계산하는 구조다. 전체 지식 용량은 260억 파라미터급이지만 실제 계산량은 40억 파라미터 모델에 가까워 응답이 빠르고 비용이 낮다.</p>
+  <p>이번 세대의 중심은 '도구 사용'이다. 환자의 수년치 기록을 한꺼번에 문맥(context)에 넣는 대신, 모델이 FHIR(전자의무기록 표준 데이터 형식) 서버나 SQL 데이터베이스에 보낼 쿼리를 직접 써서 필요한 검사값·처방만 가져온 뒤 추론하는 방식이다. 단계별 추론(chain-of-thought)과 구조화된 함수 호출(function calling)을 함께 학습시켰다고 한다. 점수 계산식(예: 신기능 추정, 위험 점수)처럼 틀리기 쉬운 계산은 파이썬 코드를 써서 개발자 쪽 격리 환경(sandbox)에서 실행하게 할 수 있다. 답변에는 사용자가 제공한 가이드라인·문헌의 해당 구절을 인용하도록 학습해, 의사가 원문과 대조할 수 있게 했다고 구글은 설명한다.</p>
+  <p>E4B는 정확도에 민감한 층은 높은 정밀도로 두고 나머지를 4비트로 줄인 혼합 정밀도 양자화(quantization)판이 있어, 구글 LiteRT-LM으로 휴대폰·노트북에서 인터넷 연결 없이 돌릴 수 있다.</p>
+
+  <h3><span class="marker">/</span>왜 중요한가</h3>
+  <p>병원은 환자 데이터를 외부 API로 보내기 어려워, 원내 서버에서 직접 돌릴 수 있는 공개 모델 수요가 있다. 헬스케어 다이브는 OpenAI·앤트로픽이 의료 전용 공개 모델을 내지 않는다는 점을 짚었다. MedGemma 2는 단일 GPU나 휴대폰에서 돌아가는 크기로, 원내 EHR에 붙는 에이전트를 직접 만들려는 개발자에게 출발점이 된다. 구글이 소개한 사례로는 탄자니아 자카란다 헬스(Jacaranda Health)가 MedGemma를 미세조정해 모성 건강 문자 상담에 쓰고 있고, 인도 AIIMS 뉴델리가 외래 분류(triage)·피부질환 선별 도구를 만들어 평가 중이다(성과 수치는 없음).</p>
+  <p>지금 당장 되는 것은 '내려받아 실험하는 것'까지다. 진료 현장에 쓰려면 각 기관이 자기 데이터로 검증하고, 용도에 따라 의료기기(SaMD) 인허가를 따로 받아야 한다.</p>
+
+  <div class="callout yellow">
+    <span class="ico">⚠️</span>
+    <div class="body">
+      <p><b>짚어둘 점</b> — ① 공개된 성능은 전부 구글이 직접 측정한 값이고, 비교 대상은 자기 기반 모델 Gemma 4뿐이다. MedGemma 1세대나 다른 회사 모델, 사람 의사와의 비교는 없다. 리서치 블로그 그래프의 절대 점수도 어느 막대가 어느 모델인지 본문만으로는 확인되지 않는다. ② '근거 기반 QA' 벤치마크는 구글 내부 데이터셋이라 외부에서 재현할 수 없다. ③ 상대 개선율은 기준점이 낮으면 커 보인다 — E4B의 '2.5배', '+56%'는 소형 기반 모델 점수가 낮았기 때문일 수 있다. ④ 학습에 쓴 비공개 데이터 구성이 공개되지 않아, 공개 벤치마크 문항과 겹치는지(데이터 오염) 확인할 수 없다. ⑤ 전향적 임상 검증, 외부 기관 재현, 규제 승인은 하나도 없다. 구글도 출력이 "진단·치료 결정에 직접 쓰이도록 의도된 것이 아니며" 벤치마크가 "특정 의료 용도에 안전하다는 뜻이 아니다"라고 명시했다. ⑥ 가상 EHR에서 쿼리를 잘 쓰는 것과, 기관마다 구조가 다르고 데이터가 지저분한 실제 EHR에서 쓰는 것은 다르다. 모델이 잘못된 쿼리로 엉뚱한 환자 기록이나 일부 기록만 가져와도 답은 그럴듯하게 나올 수 있다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>알아두면 좋은 용어</h3>
+  <div class="terms">
+    <div class="term">
+      <div class="en">Open-weight model (공개 가중치 모델)</div>
+      <div class="ko">학습된 파라미터 파일을 공개해 누구나 내려받아 자기 서버에서 돌리고 미세조정할 수 있는 모델</div>
+    </div>
+    <div class="term">
+      <div class="en">Mixture-of-Experts (MoE, 전문가 혼합)</div>
+      <div class="ko">여러 하위 신경망 중 토큰마다 일부만 계산에 쓰는 구조. 큰 모델의 용량을 작은 모델의 계산량으로 쓰는 방식</div>
+    </div>
+    <div class="term">
+      <div class="en">FHIR (Fast Healthcare Interoperability Resources)</div>
+      <div class="ko">HL7이 만든 전자의무기록 데이터 교환 표준. 환자·검사·처방 등을 정해진 형식의 '리소스'로 주고받는다</div>
+    </div>
+    <div class="term">
+      <div class="en">Tool calling (도구 호출)</div>
+      <div class="ko">모델이 답을 바로 쓰는 대신 정해진 형식으로 외부 함수·DB·계산기를 부르고, 그 결과를 받아 다시 추론하는 기능</div>
+    </div>
+    <div class="term">
+      <div class="en">Grounding (근거 연결)</div>
+      <div class="ko">답변을 주어진 문서의 특정 구절에 묶어 인용하게 하는 것. 지어낸 내용(환각)을 사람이 확인하기 쉽게 한다</div>
+    </div>
+    <div class="term">
+      <div class="en">Quantization (양자화)</div>
+      <div class="ko">파라미터를 16비트에서 4·8비트 등으로 줄여 메모리와 연산을 아끼는 기법. 정확도가 일부 떨어질 수 있다</div>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>출처</h3>
+  <div class="src">
+    <div class="item"><a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/">Introducing MedGemma 2: our most capable open model for health AI developers</a> — Google Research, 2026년 12월 3일</div>
+    <div class="item"><a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/">Introducing MedGemma 2: our most advanced open model for healthcare</a> — Google, 2026년 12월 3일</div>
+    <div class="item"><a href="https://huggingface.co/collections/google/medgemma-2">MedGemma 2 모델 컬렉션</a> — Hugging Face</div>
+    <div class="item"><a href="https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/">Google deepens clinical AI push with new open model for developers</a> — Healthcare Dive, 2026년 12월 3일</div>
+  </div>
+</article>
+  <details class="toggle">
+    <summary>지난 회차 82개</summary>
 <article class="entry" id="a82">
   <div class="entry-meta">
     <span class="chip">82회차</span>
@@ -472,8 +558,6 @@
     <div class="item"><a href="https://www.forbes.com/sites/gabrielalinzainescu/2026/12/06/post-quantum-cryptography-gets-an-ai-deadline-from-nsa-and-big-tech/">Post-Quantum Cryptography Gets An AI Deadline From NSA And Big Tech</a> — Forbes, 2026년 12월 6일</div>
   </div>
 </article>
-  <details class="toggle">
-    <summary>지난 회차 81개</summary>
 <article class="entry" id="a81">
   <div class="entry-meta">
     <span class="chip">81회차</span>
