@@ -294,6 +294,7 @@
   <!-- INDEX:START — 새 회차는 이 목록 맨 위에 <a> 하나 추가 -->
   <nav class="toc">
     <div class="toc-label">회차</div>
+    <a href="#a86"><span class="n">86회차</span><span class="t">영국 항소법원, 게티이미지의 스태빌리티 AI 상대 저작권 항소 기각 — "Stable Diffusion 가중치는 학습 이미지의 침해 복제물이 아니다", 다운로드된 가중치는 법상 '물품(article)'도 아니라고 판단 (판결문 원문 미열람, 영국 밖 학습 문제는 다루지 않음)</span><span class="gloss">규제·정책 · 저작권</span></a>
     <a href="#a85"><span class="n">85회차</span><span class="t">앤트로픽, 사전학습 데이터가 모델의 오정렬에 상당 부분 기여한다는 분석 공개 — 위험 데이터 3%를 걸러내자 연구용 모델의 '자발적 오정렬' 비율이 1~2%에서 0.3~0.9%로 (연구 규모 모델 실험, 앤트로픽 자체 분석)</span><span class="gloss">안전성·정렬 · 연구</span></a>
     <a href="#a84"><span class="n">84회차</span><span class="t">알리바바, Qwen4 계열 첫 공개 가중치 모델 'Qwen4-35B-A3B' 공개 — 총 350억·토큰당 활성 30억 파라미터 MoE, 컨텍스트 약 100만 토큰, Apache 2.0 (독립 평가 지수 25점으로 같은 크기대 공개 모델 1위, 출력 토큰 사용량은 중앙값의 약 2.4배)</span><span class="gloss">오픈소스 · 모델 출시</span></a>
     <a href="#a83"><span class="n">83회차</span><span class="t">구글, 의료용 공개 모델 'MedGemma 2' 출시 — 26B MoE(토큰당 4B 활성)·온디바이스 E4B 두 종, FHIR·SQL 조회와 도구 호출 학습 (성능 수치는 기반 모델 Gemma 4 대비 구글 자체 평가)</span><span class="gloss">의료 AI · 오픈소스</span></a>
@@ -383,6 +384,90 @@
   <!-- INDEX:END -->
 
   <!-- ENTRIES:START — 새 회차 <article class="entry">는 이 줄 바로 아래에 -->
+<article class="entry" id="a86">
+  <div class="entry-meta">
+    <span class="chip">86회차</span>
+    <span>2026년 12월 13일</span>
+    <span class="chip type">규제·정책 · 저작권</span>
+  </div>
+
+  <h2 class="headword">영국 항소법원, 게티이미지의 스태빌리티 AI 상대 저작권 항소 기각 — "Stable Diffusion 가중치는 학습 이미지의 침해 복제물이 아니다", 다운로드된 가중치는 법상 '물품(article)'도 아니라고 판단 (판결문 원문 미열람, 영국 밖 학습 문제는 다루지 않음)</h2>
+  <div class="lede">Getty Images (US) Inc & Ors v Stability AI Ltd, [2026] EWCA Civ 1599 · 잉글랜드·웨일스 항소법원(Court of Appeal) · 2026년 12월 10일</div>
+
+  <div class="callout blue">
+    <span class="ico">💡</span>
+    <div class="body">
+      <p>게티이미지는 스태빌리티 AI가 자사 사진으로 학습한 Stable Diffusion 모델을 영국에 들여온 것 자체가 저작권 침해라고 주장했지만, 항소법원은 이를 받아들이지 않았다. 모델 가중치가 학습 이미지의 복제본을 담고 있지 않으므로 '침해 복제물(infringing copy)'이 아니라는 1심 결론을 유지했다. 1심과 달리 인터넷으로 내려받은 가중치는 법이 말하는 '물품'에 해당하지 않는다는 판단도 덧붙였다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>무슨 일인가</h3>
+  <p>게티이미지는 2023년 영국 고등법원에 스태빌리티 AI를 제소했다. 자사 사진이 허락 없이 Stable Diffusion 학습에 쓰였다는 게티의 주장이 출발점이었다. 그런데 학습은 영국 밖에서 이뤄졌고, 영국 저작권법은 영국 안에서 벌어진 복제만 다룬다. 결국 게티는 재판 과정에서 학습 자체에 대한 청구와 출력물에 대한 청구를 거둬들였다. 남은 핵심 쟁점은 하나였다. 영국 밖에서 만든 모델을 영국 사용자가 내려받을 수 있게 한 것이 '2차 침해(secondary infringement)'인가 하는 것이다.</p>
+  <p>1심(조애나 스미스 판사, [2025] EWHC 2863 (Ch), 2025년 11월 4일)은 이 청구를 기각했다. 상표 쪽에서는 일부 구버전 모델이 게티·아이스톡 워터마크를 닮은 표시가 들어간 이미지를 만든 점을 들어 제한적·과거형 침해만 인정했다. 게티는 2차 침해 부분을 항소했고, 항소법원은 2026년 12월 10일 항소를 기각했다. 주심은 아널드(Arnold) 판사다. 법률사무소 피네건(Finnegan)은 재판부가 만장일치였다고 전했다.</p>
+
+  <h3><span class="marker">/</span>핵심 내용</h3>
+  <div class="facts">
+    <div class="fact"><span class="k">사건</span><span class="v">Getty Images (US) Inc 외 v Stability AI Ltd, [2026] EWCA Civ 1599. 2026년 12월 10일 선고, 항소 기각</span></div>
+    <div class="fact"><span class="k">쟁점 ① '물품'</span><span class="v">영국 저작권법(CDPA 1988) 22·23조는 침해 복제물인 '물품(article)'을 수입·유통하는 행위를 2차 침해로 본다. 항소법원은 1심과 달리 <b>'물품'은 유형물(tangible object)</b>이라고 판단했다. 영국 사용자에게 전송된 가중치는 "무형의 정보"라는 것이다</span></div>
+    <div class="fact"><span class="k">쟁점 ② '침해 복제물'</span><span class="v">27조의 침해 복제물이 되려면 그 물품이 <b>저작물 전체나 상당 부분의 복제본을 담고 있어야 한다</b>(1심과 같은 결론). 게티 스스로 가중치가 학습 이미지를 저장하고 있지 않다고 인정했고, 암기(memorisation)도 주장하지 않았다</span></div>
+    <div class="fact"><span class="k">쟁점 ③ 유통</span><span class="v">1심은 스태빌리티가 허깅페이스(Hugging Face)를 통해 영국에서 가중치를 '유통'했다고 봤으나, 항소법원은 이를 잘못으로 봤다. 스태빌리티는 영국 밖에서 공개했을 뿐이고, 영국 안의 복제본은 사용자가 내려받으며 만든 것이라는 이유다. 다만 결론은 달라지지 않는다고 했다</span></div>
+    <div class="fact"><span class="k">판단 보류</span><span class="v">공중송신권(20조, 인터넷 공개를 다루는 조항) 청구는 게티가 제기하지 않아 판단하지 않음. 스태빌리티의 별도 모델 라이선스 사업이 영국 내 유통인지도 결론 내리지 않음</span></div>
+    <div class="fact"><span class="k">당사자 반응</span><span class="v">게티: "2차 침해 항소 결과에 실망했다", 영국 정부에 AI 개발사의 학습 데이터 공개 의무화를 촉구. 스태빌리티(크리스천 다월 법무총괄): 이번 판결로 핵심 쟁점이던 저작권 문제가 "결국 해소됐다"</span></div>
+  </div>
+
+  <h3><span class="marker">/</span>어떻게 동작하나</h3>
+  <p><b>왜 '2차 침해'였나.</b> 저작권 침해는 크게 둘로 나뉜다. 직접 복제하는 1차 침해(primary infringement)와, 남이 만든 침해 복제물을 들여오거나 팔거나 유통하는 2차 침해다. 학습 과정의 복제가 영국 밖에서 일어났으므로 게티는 1차 침해를 주장할 수 없었다. 대신 "영국 밖에서 불법으로 만들어진 물건을 영국에 들여왔다"는 논리를 택했다. 해외에서 찍은 해적판 DVD를 수입하는 경우와 같은 구조다.</p>
+  <p><b>가중치는 복제본인가.</b> 확산 모델(diffusion model)은 노이즈에서 출발해 조금씩 노이즈를 걷어내며 이미지를 만든다. 가중치(weights)는 이 과정을 조절하는 수십억 개의 숫자이고, 학습 데이터 전반의 통계적 패턴을 담는다. 개별 사진 파일을 저장해 두는 것이 아니다. 게티는 "복제본을 담고 있지 않아도, 만들어지는 과정에서 침해가 있었다면 결과물은 침해 복제물"이라고 주장했다. 아널드 판사는 이를 두고 "저작물의 복제본이 아닌데도 침해 복제물이 될 수 있다면 직관에 반한다. 그런데 게티의 해석은 바로 그런 결과를 낳는다"고 썼다(피네건 인용).</p>
+  <p><b>'물품' 해석.</b> 1심은 디지털 파일도 '물품'이 될 수 있다고 봤다. 항소법원은 의회가 전자적 전송은 20조(공중송신)와 24조 2항에서 따로 다뤘다는 점을 들어, 22·23조의 '물품'을 유형물로 한정했다. 이 판단만으로도 게티 청구는 성립하지 않는다. 그런데도 재판부가 두 쟁점을 모두 판단한 것은, 사건이 대법원으로 갈 경우를 대비한 것이라고 피네건은 설명했다.</p>
+
+  <h3><span class="marker">/</span>왜 중요한가</h3>
+  <p>생성형 AI 모델 자체가 학습 데이터의 '복제물'인지에 대해 영국 상급법원이 처음으로 판단을 내렸다. 이번 판결에 따르면, 학습 데이터를 외우지 않은 모델은 해외에서 학습해 영국에 배포해도 이 경로로는 저작권 침해가 되지 않는다. 법률사무소 위더스(Withers)는 AI 개발사에 유리한 판결로 평가했다. 아일랜드 로소사이어티 가제트가 인용한 논평가 길 데니스는 "영국에서 어느 정도의 법적 확실성은 주지만 전면 면책은 아니다"라고 했다.</p>
+  <p>판결이 정하지 않은 것도 많다. 영국 안에서 학습했다면 침해인지, 모델이 특정 학습 이미지를 외워서 재현하면 어떻게 되는지, 출력물이 침해인지는 다루지 않았다. 그래서 권리자 측은 법원보다 입법으로 학습 데이터 공개를 요구하는 쪽에 무게를 싣고 있다.</p>
+
+  <div class="callout yellow">
+    <span class="ico">⚠️</span>
+    <div class="body">
+      <p><b>짚어둘 점</b> — (1) 이 글은 판결문 원문을 직접 읽지 못하고, 판결문을 인용한 법률사무소(피네건·핀센트 메이슨스·위더스)와 아일랜드 로소사이어티 가제트의 보도를 대조해 썼다. 판결문 인용구와 조문 해석은 여러 곳에서 일치하는 것만 옮겼다. 배석 판사 이름은 출처마다 달라 적지 않았다. (2) 판결은 사실관계가 아주 좁다. 게티가 학습 청구를 거둬들였고, 가중치가 이미지를 저장하지 않는다는 점을 인정했으며, 암기도 주장하지 않았다. 학습 데이터를 상당 부분 외운 모델이라면 쟁점 ②의 결론이 달라질 수 있다. (3) 공중송신권(20조) 청구는 아예 제기되지 않았다. 다른 권리자가 이 조항으로 소송하면 결과가 달라질 여지가 있다. (4) 게티가 대법원 상고 허가를 신청할지는 아직 알려지지 않았다. (5) 영국 판례일 뿐이고 미국·EU 소송에는 직접 효력이 없다. EU는 AI법으로 범용 AI 개발사에 학습 데이터 요약 공개 의무를 따로 두고 있다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>알아두면 좋은 용어</h3>
+  <div class="terms">
+    <div class="term">
+      <div class="en">Secondary infringement (2차 침해)</div>
+      <div class="ko">직접 복제하지 않았어도, 침해 복제물임을 알면서 수입·판매·유통한 행위를 침해로 보는 제도</div>
+    </div>
+    <div class="term">
+      <div class="en">Infringing copy (침해 복제물)</div>
+      <div class="ko">영국 저작권법 27조의 개념. 이번 판결은 저작물의 복제본을 실제로 담고 있어야 한다고 봤다</div>
+    </div>
+    <div class="term">
+      <div class="en">Model weights (모델 가중치)</div>
+      <div class="ko">학습으로 정해진 신경망 내부 숫자의 집합. 내려받아 돌리는 '모델 파일'의 실체다</div>
+    </div>
+    <div class="term">
+      <div class="en">Memorisation (암기)</div>
+      <div class="ko">모델이 특정 학습 데이터를 거의 그대로 재현할 만큼 외우는 현상. 저작권 분쟁에서 복제 여부를 가르는 핵심 사실관계다</div>
+    </div>
+    <div class="term">
+      <div class="en">Communication to the public (공중송신권, CDPA 20조)</div>
+      <div class="ko">저작물을 인터넷 등으로 공중이 접근할 수 있게 하는 권리. 이번 사건에서는 청구되지 않았다</div>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>출처</h3>
+  <div class="src">
+    <div class="item"><a href="https://www.judiciary.uk/judgments/getty-images-v-stability-ai/">Getty Images v Stability AI — 1심 판결 [2025] EWHC 2863 (Ch)</a> — 영국 사법부, 2025년 11월 4일</div>
+    <div class="item"><a href="https://www.finnegan.com/en/insights/blogs/european-ip-blog/getty-images-v-stability-ai-uk-court-of-appeal-dismisses-secondary-copyright-infringement-appeal.html">Getty Images v Stability AI: UK Court of Appeal Dismisses Secondary Copyright Infringement Appeal</a> — Finnegan, 2026년 12월</div>
+    <div class="item"><a href="https://www.lawsociety.ie/gazette/top-stories/2026/december/london-court-rejects-getty-copyright-appeal/">London court rejects Getty copyright appeal</a> — Law Society Gazette(아일랜드), 2026년 12월 10일</div>
+    <div class="item"><a href="https://www.pinsentmasons.com/Out-Law/News/Getty-loses-appeal-over-AI-copyright-claims">Getty loses appeal over AI copyright claims</a> — Pinsent Masons Out-Law, 2026년 12월 10일</div>
+    <div class="item"><a href="https://www.withersworldwide.com/en-gb/insight/read/getty-images-v-stability-ai-%E2%80%93-win-for-ai-developers-in-landmark-court-of-appeal-decision">Getty Images v Stability AI – win for AI developers in landmark Court of Appeal decision</a> — Withers, 2026년 12월</div>
+  </div>
+</article>
+
+
+  <details class="toggle">
+    <summary>지난 회차 85개</summary>
 <article class="entry" id="a85">
   <div class="entry-meta">
     <span class="chip">85회차</span>
@@ -466,9 +551,6 @@
     <div class="item"><a href="https://digg.com/ai/adssnqnv">Digg AI 요약 — 아서 콘미의 X 발표 정리</a> — Digg, 2026년 12월</div>
   </div>
 </article>
-
-  <details class="toggle">
-    <summary>지난 회차 84개</summary>
 <article class="entry" id="a84">
   <div class="entry-meta">
     <span class="chip">84회차</span>
