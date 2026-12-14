@@ -294,6 +294,7 @@
   <!-- INDEX:START — 새 회차는 이 목록 맨 위에 <a> 하나 추가 -->
   <nav class="toc">
     <div class="toc-label">회차</div>
+    <a href="#a88"><span class="n">88회차</span><span class="t">하버드 의대 주도 연구진, 의료 AI의 호출 기록을 남기는 공통 로그 규약 'MedLog'를 Nature에 발표 — 9개 필드로 호출 1건씩 기록, 병원 4곳에 적용해 개발자도 몰랐던 동작을 찾았다고 보고 (수치는 프리프린트 기준, 무작위시험이 아닌 관찰 결과)</span><span class="gloss">의료 AI · 병원 도입·실사용 모니터링</span></a>
     <a href="#a87"><span class="n">87회차</span><span class="t">MIT·카본매퍼 연구진, AI 데이터센터 '콜로서스 2' 전력용 가스터빈의 질소산화물 배출을 위성으로 측정 — 2026년 2월 이후 평균 시간당 870kg, 허가 조건대로 운영했을 때 예상치의 약 19배 (PNAS, 위성 추정치는 굴뚝 실측보다 낮게 나오는 경향을 보정한 값)</span><span class="gloss">연구 논문 · 인프라·환경</span></a>
     <a href="#a86"><span class="n">86회차</span><span class="t">영국 항소법원, 게티이미지의 스태빌리티 AI 상대 저작권 항소 기각 — "Stable Diffusion 가중치는 학습 이미지의 침해 복제물이 아니다", 다운로드된 가중치는 법상 '물품(article)'도 아니라고 판단 (판결문 원문 미열람, 영국 밖 학습 문제는 다루지 않음)</span><span class="gloss">규제·정책 · 저작권</span></a>
     <a href="#a85"><span class="n">85회차</span><span class="t">앤트로픽, 사전학습 데이터가 모델의 오정렬에 상당 부분 기여한다는 분석 공개 — 위험 데이터 3%를 걸러내자 연구용 모델의 '자발적 오정렬' 비율이 1~2%에서 0.3~0.9%로 (연구 규모 모델 실험, 앤트로픽 자체 분석)</span><span class="gloss">안전성·정렬 · 연구</span></a>
@@ -385,6 +386,93 @@
   <!-- INDEX:END -->
 
   <!-- ENTRIES:START — 새 회차 <article class="entry">는 이 줄 바로 아래에 -->
+<article class="entry" id="a88">
+  <div class="entry-meta">
+    <span class="chip">88회차</span>
+    <span>2026년 12월 15일</span>
+    <span class="chip type">의료 AI · 병원 도입·실사용 모니터링</span>
+  </div>
+
+  <h2 class="headword">하버드 의대 주도 연구진, 의료 AI의 호출 기록을 남기는 공통 로그 규약 'MedLog'를 Nature에 발표 — 9개 필드로 호출 1건씩 기록, 병원 4곳에 적용해 개발자도 몰랐던 동작을 찾았다고 보고 (수치는 프리프린트 기준, 무작위시험이 아닌 관찰 결과)</h2>
+  <div class="lede">A universal log for medical AI · Noori, Zitnik, Kohane 외(54개 기관·11개국) · Nature, 2026년 12월 8일 게재(DOI 10.1038/s41586-026-11510-7)</div>
+
+  <div class="callout blue">
+    <span class="ico">💡</span>
+    <div class="body">
+      <p>병원에 들어간 AI가 실제로 누구에게 무엇을 입력받아 무엇을 내놨는지 일관되게 남기는 표준이 없었다. 하버드 의대 마린카 지트닉·아이작 코헤인 연구팀은 컴퓨터 시스템의 공통 로그 규약 syslog를 본뜬 'MedLog'를 오픈소스로 내놓고, 스위스·베트남·미국 병원 4곳의 AI에 붙여 봤다. 연구진에 따르면 네 곳 모두에서 개발자도 몰랐던 동작이 드러났다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>무슨 일인가</h3>
+  <p>의료 AI의 성능은 보통 허가 전에 과거 데이터로 한 번 검증하고 끝난다. 그런데 실제 병원에서는 환자 구성, 검사 습관, 날씨, 업무 흐름이 바뀌면서 성능이 변한다. 이를 잡아내려면 AI가 실제로 어떻게 쓰였는지 기록이 있어야 하는데, 프리프린트에서 연구진은 "EHR 감사 로그(audit log)는 AI 모델 사용을 담지 않는다"고 지적한다. 하버드 의대 보도자료는 미국 의료기관의 약 75%가 어떤 형태로든 AI를 쓴다고 보고한다는 수치를 함께 인용했다.</p>
+  <p>연구팀은 2025년 10월 arXiv에 프리프린트("A global log for medical AI")를 올렸고, 수정본이 12월 8일 Nature에 실렸다. 규약 명세와 코드(GitHub mims-harvard/MedLog)는 공개돼 있다. 저자 중에는 구글 딥마인드, 마이크로소프트 리서치, Epic(집필 당시), HIMSS 소속 인사가 포함돼 있다. 이 글의 세부 수치는 Nature 최종본이 아닌 arXiv 프리프린트에서 확인한 것이다.</p>
+
+  <h3><span class="marker">/</span>핵심 내용</h3>
+  <div class="facts">
+    <div class="fact"><span class="k">발표 주체</span><span class="v">하버드 의대(지트닉 랩·코헤인), 54개 기관·11개국 공동 저자</span></div>
+    <div class="fact"><span class="k">무엇을</span><span class="v">의료 AI 모델 호출(invocation) 1건마다 기록 1개를 남기는 공통 로그 규약 MedLog</span></div>
+    <div class="fact"><span class="k">기록 구조</span><span class="v"><b>9개 핵심 필드</b> — 헤더, 모델, 사용자, 대상(환자 등), 입력, 내부 산출물, 출력, 결과(outcome), 피드백</span></div>
+    <div class="fact"><span class="k">적용 사례</span><span class="v">베른대병원 ICU 조기경보(114일·212명·기록 223,840건), 호찌민 열대병원 파상풍 웨어러블 경보(289일·15명·3,406건), UC샌디에이고 패혈증 품질보고(SEP-1) LLM(89일·60명·3,766건), 마운트사이나이 예약 불참 예측(244일·791,319명·2,914,264건)</span></div>
+    <div class="fact"><span class="k">공개 범위</span><span class="v">명세 사이트와 GitHub 코드 공개. 라이선스 종류는 확인하지 못함</span></div>
+  </div>
+
+  <h3><span class="marker">/</span>어떻게 동작하나</h3>
+  <p>syslog는 서버·네트워크 장비가 서로 달라도 같은 형식으로 사건을 기록하게 해 주는 규약이다. MedLog는 이를 의료 AI에 옮겼다. AI가 한 번 호출될 때마다 기록 하나가 생기고, 처음 메시지에 헤더·모델(ID·버전·모델 카드)·사용자(의사라면 EHR 식별자)·대상(환자 ID 등)·입력이 들어간다. 출력, 이후의 임상 결과, 사용자 피드백은 나중에 같은 기록에 덧붙인다. 그래서 추론이 실패해도 기록은 남는다. 추론 과정(reasoning trace)이나 검색 증강 생성(RAG, 외부 문서를 찾아 답에 반영하는 방식)에 쓴 문맥 같은 '내부 산출물'은 선택 항목이다.</p>
+  <p>모든 걸 다 남기면 저장량이 커지기 때문에, 위험도에 따라 일부만 표본으로 남기는 방식(risk-based sampling), 시기별로 보관 기간을 달리하는 정책, 네트워크가 끊겨도 나중에 몰아서 전송하는 쓰기 지연 캐시(write-behind caching)를 넣었다고 연구진은 밝혔다. 기록에는 원본 데이터 대신 데이터베이스 위치를 가리키는 참조를 담을 수 있다.</p>
+  <p>프리프린트에 실린 사례 결과(연구진 분석):</p>
+  <p><b>베른 ICU</b> — 순환부전 예측 AUROC가 여성 0.81, 남성 0.87로 차이가 났고, 호흡부전 예측 AUROC는 50세 미만 0.97에서 65세 이상 0.82로 낮아졌다. 보도자료에 따르면 마지막 채혈 뒤 시간이 지날수록 환자가 순환부전에 가까워져도 경보가 줄었다. AUROC(곡선하면적)는 위험군과 비위험군을 얼마나 잘 가르는지를 0.5(무작위)~1(완벽)로 나타내는 지표다.</p>
+  <p><b>호찌민 파상풍</b> — 90% 이상 확률의 경보 비율이 밤 39.8%, 낮 14.6%였다. 경보가 많아 의료진의 경보 피로(alert fatigue)가 생겼고, 연구진은 선택형 경보 억제 장치를 제안했다.</p>
+  <p><b>UC샌디에이고 SEP-1</b> — LLM에 17개 보고 항목을 물었다. 같은 환자·같은 항목에서 답이 모두 일치한 경우가 83.6%였고, '이미 퇴원했는가' 질문에서는 환자의 36.6%에서 적어도 한 번 답이 엇갈렸다.</p>
+  <p><b>마운트사이나이</b> — 보도자료에 따르면 폭염·폭설 같은 악천후 때 예측 정확도가 기대보다 낮았다.</p>
+
+  <h3><span class="marker">/</span>왜 중요한가</h3>
+  <p>AI 의료기기의 시판 후 감시는 규제기관과 병원 모두의 숙제다. 비슷한 시기에 미국 FDA는 비영리기관 ECRI와 병원 내 AI 기기의 실사용 성능을 감시하는 체계를 만드는 계약을 맺었다(12월 4일 보도). 어떤 감시 체계든 비교 가능한 기록이 먼저 있어야 한다는 점에서, MedLog는 그 바탕이 될 수 있는 형식을 제안한 셈이다.</p>
+  <p>지금 당장 가능한 것은 연구 목적으로 코드를 받아 자기 병원 AI에 붙여 보는 것이다. 연구진은 미국·이스라엘·독일로 확대할 계획이라고 밝혔다. 다만 EHR 업체나 규제기관이 이를 표준으로 채택한 것은 아니다.</p>
+  <p>임상 쪽에서 읽어 볼 만한 점은 결과가 아니라 질문의 종류다. "이 모델이 정확한가"보다 "어떤 환자군, 어떤 시간대, 어떤 업무 흐름에서 달라지는가"를 묻게 해 준다. 베른 사례에서 성별·연령에 따라 성능이 달랐던 것은 허가 당시 한 번의 평균 수치로는 보이지 않는 정보다.</p>
+
+  <div class="callout yellow">
+    <span class="ico">⚠️</span>
+    <div class="body">
+      <p><b>짚어둘 점</b> — ① 이 연구는 로그 규약의 실현 가능성을 보인 것이지, 로그를 썼더니 환자 결과가 좋아졌다는 전향적 비교가 아니다. 사례 4건은 기간이 89~289일로 짧고, 파상풍(15명)·SEP-1(60명) 사례는 표본이 작다. SEP-1 사례는 표(60명)와 그림 설명(48명)의 환자 수가 다르다. ② 베른 사례에서 채혈 간격과 경보의 관계에 대해 저자들도 "인과관계를 보이지 않는다"고 적었다. ③ 결과(outcome) 연결은 "간접적이고 지연되는" 경우가 많다고 저자들이 인정했다. 로그만으로 AI가 틀렸는지 판정하기 어렵다. ④ 의사·환자 식별자와 입력이 담긴 상세 기록은 그 자체로 개인정보 위험이 된다. 저자들도 멤버십 추론(membership inference, 특정인이 데이터에 포함됐는지 알아내는 공격)과 모델 추출 공격 위험을 짚었다. 병원이 저장·접근 통제 비용을 감당해야 한다. ⑤ "개발자도 몰랐던 동작"은 연구진 서술이며, 외부 기관이 같은 로그로 재분석한 결과는 아직 없다. 이 글의 수치는 프리프린트에서 가져왔고 Nature 최종본과 다를 수 있다. ⑥ 산업계 저자가 참여했으며, 실제 표준이 되려면 EHR 업체·규제기관의 채택이 필요하다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>알아두면 좋은 용어</h3>
+  <div class="terms">
+    <div class="term">
+      <div class="en">syslog</div>
+      <div class="ko">서로 다른 컴퓨터 시스템의 사건을 같은 형식으로 기록·전송하는 표준 로그 규약. MedLog가 본뜬 모델</div>
+    </div>
+    <div class="term">
+      <div class="en">Post-market surveillance (시판 후 감시)</div>
+      <div class="ko">허가받은 의료기기가 실제 사용 환경에서도 안전하고 성능이 유지되는지 계속 확인하는 활동</div>
+    </div>
+    <div class="term">
+      <div class="en">Dataset shift (데이터 분포 변화)</div>
+      <div class="ko">학습 때와 실제 사용 때의 환자·검사·환경 특성이 달라져 모델 성능이 변하는 현상</div>
+    </div>
+    <div class="term">
+      <div class="en">Alert fatigue (경보 피로)</div>
+      <div class="ko">경보가 너무 잦아 의료진이 경보에 둔감해지고 중요한 경보도 놓치게 되는 현상</div>
+    </div>
+    <div class="term">
+      <div class="en">SEP-1</div>
+      <div class="ko">미국 CMS의 중증 패혈증·패혈성 쇼크 진료 질 지표. 차트를 수작업으로 검토해 보고해야 해 부담이 크다</div>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>출처</h3>
+  <div class="src">
+    <div class="item"><a href="https://arxiv.org/pdf/2510.04033">A global log for medical AI (arXiv 프리프린트 2510.04033)</a> — Noori 외</div>
+    <div class="item"><a href="https://www.broadinstitute.org/publications/broad1385206">A universal log for medical AI — Nature 서지 정보(DOI 10.1038/s41586-026-11510-7)</a> — Broad Institute 출판 목록</div>
+    <div class="item"><a href="https://www.eurekalert.org/news-releases/1155100">Monitoring medical AI in the real world</a> — 하버드 의대 보도자료(EurekAlert), 2026년 12월 8일</div>
+    <div class="item"><a href="https://zitniklab.hms.harvard.edu/2026/06/28/MedLog/">MedLog</a> — 하버드 지트닉 랩, 2026년 6월 28일</div>
+    <div class="item"><a href="https://www.mddionline.com/artificial-intelligence/ecri-lands-fda-contract-to-track-real-world-ai-device-performance">ECRI Lands FDA Contract to Track Real-World AI Device Performance</a> — MD+DI, 2026년 12월 4일</div>
+  </div>
+</article>
+
+  <details class="toggle">
+    <summary>지난 회차 87개</summary>
 <article class="entry" id="a87">
   <div class="entry-meta">
     <span class="chip">87회차</span>
@@ -468,10 +556,6 @@
     <div class="item"><a href="https://fastcompany.com/91655608/spacex-data-center-air-pollution-in-space-mit-study">SpaceX data center air pollution seen from space, MIT study</a> — Fast Company, 2026년 12월</div>
   </div>
 </article>
-
-
-  <details class="toggle">
-    <summary>지난 회차 86개</summary>
 <article class="entry" id="a86">
   <div class="entry-meta">
     <span class="chip">86회차</span>
