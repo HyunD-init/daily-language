@@ -292,6 +292,7 @@
   <div class="page-sub">최근 화제가 된 연구·기술·정책 하나를 매일 아침 하나씩 · 하루 5분</div>
 
   <!-- INDEX:START — 새 회차는 이 목록 맨 위에 <a> 하나 추가 -->
+    <a href="#m106"><span class="n">106회차</span><span class="t">희귀질환 진단 특화 추론 언어모델 RaDaR, 의사 76명 무작위시험에서 진단 정확도 49.4% vs 인터넷 검색만 28.0%(차이 21.4%p) — 오답에 대한 과신도 함께 증가(Nature Medicine)</span><span class="gloss">의료 AI·희귀질환 진단</span></a>
     <a href="#m105"><span class="n">105회차</span><span class="t">중환자실 인플루엔자 환자에서 오셀타미비르, 무치료 대비 90일 생존 개선 없음 — 90일 사망 19.6% vs 13.7%, 100명당 약 5명 초과 사망 추정(REMAP-CAP, Lancet)</span><span class="gloss">감염·중환자의학(인플루엔자)</span></a>
     <a href="#m104"><span class="n">104회차</span><span class="t">FXIa 억제제 밀벡시안, 비심인성 허혈성 뇌졸중·고위험 TIA 2차 예방 3상 LIBREXIA-STROKE에서 1차 평가변수 미충족 — 뇌졸중 수치상 감소에 그쳐, 주요 출혈 증가 없음(BMS·J&amp;J 탑라인)</span><span class="gloss">신경학·뇌졸중 예방(항응고)</span></a>
     <a href="#m103"><span class="n">103회차</span><span class="t">탈쿠타맙(GPRC5D×CD3) + 다라투무맙 ± 포말리도마이드, 1차 이상 치료 후 재발·불응 다발골수종에 FDA 승인 — 3상 MonumenTAL-3에서 DPd 대비 PFS HR 0.28·0.33, 2년 PFS 81.3%·77.6% vs 51.2%</span><span class="gloss">종양학·혈액종양(다발골수종)</span></a>
@@ -403,6 +404,94 @@
   <!-- INDEX:END -->
 
   <!-- ENTRIES:START — 새 회차 <article class="entry">는 이 줄 바로 아래에 -->
+<article class="entry" id="m106">
+  <div class="entry-meta">
+    <span class="chip">106회차</span>
+    <span>2026년 12월 22일</span>
+    <span class="chip type">의료 AI·희귀질환 진단</span>
+  </div>
+
+  <h2 class="headword">희귀질환 진단 특화 추론 언어모델 RaDaR, 의사 76명 무작위시험에서 진단 정확도 49.4% vs 인터넷 검색만 28.0%(차이 21.4%p) — 오답에 대한 과신도 함께 증가(Nature Medicine)</h2>
+  <div class="lede">A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial · Nature Medicine · 2026년 12월 9일 온라인 게재(사전공개본 arXiv:2606.24510)</div>
+
+  <div class="callout blue">
+    <span class="ico">💡</span>
+    <div class="body">
+      <p>칭화대·북경협화의원(PUMCH) 연구진이 병원 내부에 설치해 쓸 수 있는 320억(32B) 파라미터 공개 모델 RaDaR를 만들고, 의사 단위 무작위시험으로 보조 효과를 평가했다. 확진된 실제 희귀질환 증례를 푼 의사들의 진단 정확도는 RaDaR 보조군 49.4%, 인터넷 검색만 쓴 대조군 28.0%였다(차이 21.4%p, 95% CI 11.2–31.7, P&lt;0.0001). 풀이 시간은 줄지 않았고, 틀린 답에 높은 확신을 준 비율은 보조군에서 더 높았다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>무슨 일인가</h3>
+  <p>희귀질환은 개별 질환의 유병률이 낮아 임상의가 평생 한 번도 보지 못하는 경우가 많고, 여러 과를 전전한 뒤에야 진단되는 이른바 진단 방랑(diagnostic odyssey)이 흔하다. 이 연구의 후향 코호트(113명)에서도 증상 발생부터 확진까지 평균 46.1개월이 걸렸다. 범용 대규모 언어모델(LLM)이 감별진단을 돕는다는 보고는 많았지만, 대부분은 모델 단독 성능을 벤치마크로 잰 것이고, 「의사가 그 모델을 쓰면 실제로 더 잘 맞히는가」를 무작위 배정으로 확인한 연구는 드물었다. 또 상용 폐쇄형 모델은 환자 기록을 외부로 보낼 수 없는 병원에서는 쓰기 어렵다는 문제가 있었다.</p>
+  <p>연구는 세 부분으로 구성된다. ① 모델 개발과 벤치마크: 공개 추론 모델 DeepSeek-R1-Distill-Qwen-32B를 바탕으로, 실제 증례 보고 49,170건(PMC 증례 보고 기반 RareArena)과 질환 데이터베이스로부터 생성한 합성 증례 104,666건을 학습시켰다. ② 후향 코호트: 이미 확진된 환자 113명(PUMCH 86명, 다른 1개 기관 27명)의 진료 기록을 시간 순서대로 모델에 넣어, 의무기록에 해당 질환 의심이 처음 적히기 전에 모델이 그 진단을 상위 5개 안에 올리는지 보았다. ③ 무작위 의사 보조 시험(ChiCTR2500115619): 2026년 1월 초 온라인으로 모집한 28개 병원 의사 84명을 의사 단위로 무작위 배정했고 76명이 완료했다(대조군 40명, RaDaR군 36명). 진료과는 소아과·내과·신경과, 임상 경력 중앙값은 4년(IQR 2–9)이었다. 증례는 PUMCH에서 희귀질환으로 확진된 실제 환자 기록 50건으로, 진단명이 기록되거나 결정적 유전자·병원체 검사가 나오기 직전까지만 잘라 제시했다. 각 의사는 자기 진료과 증례 5건을 먼저 도구 없이 풀고(기저 정확도), 이어 배정된 방식으로 다시 풀었다. 대조군은 인터넷 검색만 허용(LLM 사용 금지), RaDaR군은 인터넷 검색에 RaDaR를 자유롭게 썼다. 정답 여부는 배정을 모르는 평가자 2명이 판정했다(최종 진단과 일치, 더 구체적이거나 밀접하게 관련된 진단이면 정답).</p>
+
+  <h3><span class="marker">/</span>핵심 결과</h3>
+  <div class="facts">
+    <div class="fact"><span class="k">대상</span><span class="v">의사 <b>84명</b> 무작위 배정, <b>76명</b> 완료(28개 병원, 소아과·내과·신경과, 경력 중앙값 4년) · 확진된 실제 희귀질환 증례 50건 중 의사당 5건</span></div>
+    <div class="fact"><span class="k">비교</span><span class="v">인터넷 검색 + RaDaR(36명) vs 인터넷 검색만(40명)</span></div>
+    <div class="fact"><span class="k">기저 정확도(도구 없이)</span><span class="v">RaDaR군 13.3% vs 대조군 11.5% (P=0.60) — 두 군 출발점은 비슷</span></div>
+    <div class="fact"><span class="k">1차 결과(진단 정확도)</span><span class="v"><b>49.4% vs 28.0%</b>, 절대 차이 <b>21.4%p</b> (95% CI 11.2–31.7, P&lt;0.0001)</span></div>
+    <div class="fact"><span class="k">증례당 소요 시간</span><span class="v">3.82분 vs 3.69분, 차이 0.14분 (95% CI −1.14~1.41, P=0.83) — 차이 없음</span></div>
+    <div class="fact"><span class="k">도움 정도 평가(5점)</span><span class="v">4.19 vs 3.36, 차이 0.83 (95% CI 0.50–1.16, P&lt;0.0001)</span></div>
+    <div class="fact"><span class="k">하위군</span><span class="v">경력·진료과에 따른 효과 차이(교호작용)는 유의하지 않음(경력 OR 0.84, P=0.695)</span></div>
+    <div class="fact"><span class="k">확신도 보정(탐색적)</span><span class="v">보정 오차 0.48 vs 0.39 (P=0.02). <b>오답 중 확신도 4~5점 비율 65.9% vs 27.1%</b></span></div>
+    <div class="fact"><span class="k">모델 단독 벤치마크(top-5 재현율)</span><span class="v">RareArena 보류 세트(12,938건·3,727개 질환) 42.5% vs DeepSeek-R1(671B) 35.5% · PUMCH 실제 의무기록 66.9% vs 61.8%</span></div>
+    <div class="fact"><span class="k">후향 코호트(113명)</span><span class="v">의무기록상 첫 의심 이전에 상위 5개 안에 최종 진단 제시 <b>61.1%</b>, 같은 방문 25.7%, 실패 13.3% · 앞선 시간 평균 1.87개월(95% CI 0.55–3.21)</span></div>
+  </div>
+
+  <h3><span class="marker">/</span>기전 · 왜 이런 결과가 나오나</h3>
+  <p>RaDaR는 답만 내는 모델이 아니라, 답 앞에 단계별 추론 과정을 생성하도록 학습된 추론 모델(reasoning model)이다. 학습은 두 단계였다. 먼저 지도 미세조정(SFT)으로 약 15만 4천 건의 증례와, 대형 모델 DeepSeek-R1이 만든 추론 궤적을 함께 학습시켰다. 큰 모델의 추론 방식을 작은 모델에 옮기는 지식 증류(knowledge distillation)에 해당한다. 이어 선호 최적화(DPO)로, 같은 증례에 대해 모델이 낸 여러 답 가운데 정답에 이른 추론과 그렇지 못한 추론을 짝지어 전자를 선호하도록 조정했다.</p>
+  <p>희귀질환에서 특히 문제가 되는 것은 학습 자료의 긴 꼬리(long tail) 분포다. 증례 보고가 몇 편뿐인 질환은 모델이 거의 학습하지 못한다. 연구진은 Orphanet과 인간 표현형 온톨로지(HPO) 같은 질환 데이터베이스의 표현형 정보를 바탕으로 합성 증례를 만들어 이 부분을 메웠고, 절제 실험에서 합성 자료 추가의 이득은 초희귀 질환 구간에서 가장 컸다(+7.3%p). 의사 보조 효과의 원리는 단순하다. 희귀질환 진단의 병목은 대개 추론 능력보다는 「그 질환을 떠올리느냐」인데, 검색 엔진은 질환명을 알아야 쓸모가 있는 반면 모델은 임상 양상에서 후보 질환명을 거꾸로 제시한다. 모델이 자유 서술 기록 전체가 아니라 표현형 용어만 받았을 때 정확도가 크게 떨어진 점(PUMCH 66.9% → 35.1%)은, 경과·검사 소견·맥락 정보가 진단에 실질적으로 기여한다는 것을 보여준다.</p>
+
+  <h3><span class="marker">/</span>왜 중요한가</h3>
+  <p>의료 AI 연구에서 모델 단독 벤치마크와 실제 임상의 보조 효과는 다른 질문이다. 이 연구는 후자를 무작위 배정과 맹검 평가로 다뤘고, 대조군에 아무 도구도 주지 않은 것이 아니라 현실에서 쓰는 인터넷 검색을 허용했다는 점에서 비교가 비교적 공정하다. 모델 크기가 32B여서 병원 자체 서버에서 구동할 수 있고 가중치·학습 자료·코드가 공개돼 있어, 환자 정보를 외부로 내보낼 수 없는 기관에서도 검증과 재현이 가능하다.</p>
+  <p>동시에 이 연구는 AI 보조의 대가도 수치로 보여준다. 정확도는 올랐지만 보조군 의사는 틀렸을 때도 확신이 높았다. 모델의 제안이 틀린 경우 의사가 이를 걸러내지 못하고 따라가는 자동화 편향(automation bias)을 시사하며, 저자들도 배치 전에 과신과 자동화 편향에 대한 안전장치가 필요하다고 적었다. 진료 현장 도입 여부는 검사 의뢰·전원·치료 결정과 환자 결과를 보는 전향 연구가 나온 뒤에 판단할 문제다.</p>
+
+  <div class="callout yellow">
+    <span class="ico">⚠️</span>
+    <div class="body">
+      <p><b>짚어둘 점</b> — ① 실제 진료가 아니라 종이 증례 시험이다. 평가변수는 「질환명을 맞혔는가」뿐이고, 진단까지의 시간 단축이나 환자 결과는 측정하지 않았다. 증례는 이미 확진된 희귀질환만 골라 결정적 검사 직전까지 정리된 기록이어서, 희귀질환일 확률이 낮고 정보가 흩어진 실제 외래 상황보다 모델에 유리하다. 흔한 질환이 섞인 환경에서의 위양성(불필요한 유전자 검사·의뢰)은 평가되지 않았다. ② 규모가 작다. 의사 76명이 각 5건을 풀었고, 증례 50건은 모두 한 병원(PUMCH)에서 나왔다. 95% 신뢰구간(11.2–31.7%p)이 넓다. 84명 중 8명이 완료하지 못했고, 완료자 수가 군 간에 다르다(40명 vs 36명). 참가자는 SNS 링크로 모집된 경력 중앙값 4년의 젊은 의사들이라 희귀질환 전문가에게 일반화하기 어렵다. ③ 정답 기준이 「밀접하게 관련된 진단」까지 포함해 넉넉하다. ④ 보조군도 절반은 틀렸고(49.4%), 오답의 65.9%에 높은 확신이 붙었다. 틀린 진단을 확신하면 추가 검사를 멈추게 되므로 정확도 향상분과 따로 따져봐야 할 위해 신호다. 다만 이 분석은 탐색적이다. ⑤ 벤치마크 오염 가능성 — 일부 평가 증례는 공개된 증례 보고에서 왔고, 바탕 모델이 이를 이미 학습했을 가능성을 저자들도 배제하지 못했다. 약 2,000개의 초희귀 질환은 학습 자료에 아예 없다. 입력은 텍스트뿐이고 영상·유전체 자료는 다루지 않는다. ⑥ 후향 코호트의 「1.87개월 앞섬」은 의무기록에 의심이 처음 적힌 시점과 비교한 것이다. 의사가 실제로 의심한 시점은 기록보다 이를 수 있고, 모델 제안이 진단을 실제로 앞당겼는지는 이 설계로 알 수 없다. ⑦ 모델 개발자가 직접 수행한 평가이며, 교신저자 1명은 제약·바이오 자문료와 스타트업 관여를 보고했다. 이 글의 수치는 저자들의 사전공개본(arXiv) 본문에서 확인한 것이고, 게재본의 주요 수치(49.4%·28.0%·21.4%p)는 보도로 대조했다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>알아두면 좋은 용어</h3>
+  <div class="terms">
+    <div class="term">
+      <div class="en">Diagnostic odyssey</div>
+      <div class="ko">진단 방랑. 희귀질환 환자가 증상 발생 후 확진까지 여러 기관과 진료과를 거치며 긴 시간을 보내는 현상.</div>
+    </div>
+    <div class="term">
+      <div class="en">Top-k recall</div>
+      <div class="ko">모델이 제시한 상위 k개 감별진단 안에 정답이 들어 있는 비율. 이 연구의 모델 벤치마크는 top-5를 주 지표로 썼다. top-1보다 넉넉한 기준이므로 수치를 볼 때 k를 확인해야 한다.</div>
+    </div>
+    <div class="term">
+      <div class="en">Knowledge distillation</div>
+      <div class="ko">지식 증류. 큰 모델(교사)의 출력이나 추론 과정을 학습 자료로 삼아 작은 모델(학생)을 훈련하는 방법.</div>
+    </div>
+    <div class="term">
+      <div class="en">Human Phenotype Ontology (HPO)</div>
+      <div class="ko">인간 표현형 온톨로지. 임상 표현형 이상을 표준 용어와 계층 구조로 정리한 체계. 희귀질환 진단 도구의 입력 형식으로 널리 쓰인다.</div>
+    </div>
+    <div class="term">
+      <div class="en">Automation bias</div>
+      <div class="ko">자동화 편향. 자동화된 시스템의 제안을 충분히 검증하지 않고 받아들이는 경향. 모델이 틀렸을 때 사람도 같이 틀리게 만든다.</div>
+    </div>
+    <div class="term">
+      <div class="en">Calibration</div>
+      <div class="ko">보정. 스스로 매긴 확신도가 실제 정답률과 얼마나 일치하는가. 확신도가 정답률보다 높으면 과신(overconfidence)이다.</div>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>출처</h3>
+  <div class="src">
+    <div class="item"><a href="https://www.nature.com/articles/s41591-026-04765-0">A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial</a> — Nature Medicine, 2026년 12월 9일 (doi:10.1038/s41591-026-04765-0)</div>
+    <div class="item"><a href="https://arxiv.org/abs/2606.24510">A specialized reasoning large language model for accelerating rare disease diagnosis: a randomized AI physician-assistance trial</a> — arXiv 사전공개본(2606.24510), 저자 원문</div>
+    <div class="item"><a href="https://scienceblog.com/in-a-randomized-trial-in-nature-medicine-physicians-using-a-new-reasoning-language-model-for-rare-disease-diagnosis-were-markedly-more-accurate-than-physicians-using-internet-search-alone/">In a randomized trial in Nature Medicine, physicians using a new reasoning language model for rare-disease diagnosis were markedly more accurate than physicians using internet search alone</a> — ScienceBlog, 2026년 12월 10일</div>
+  </div>
+</article>
+
+  <details class="toggle">
+    <summary>지난 회차 105개</summary>
 <article class="entry" id="m105">
   <div class="entry-meta">
     <span class="chip">105회차</span>
@@ -480,8 +569,6 @@
   </div>
 </article>
 
-  <details class="toggle">
-    <summary>지난 회차 104개</summary>
 <article class="entry" id="m104">
   <div class="entry-meta">
     <span class="chip">104회차</span>
