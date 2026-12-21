@@ -294,6 +294,7 @@
   <!-- INDEX:START — 새 회차는 이 목록 맨 위에 <a> 하나 추가 -->
   <nav class="toc">
     <div class="toc-label">회차</div>
+    <a href="#a95"><span class="n">95회차</span><span class="t">칭화대·베이징협화의원 등 연구진, 희귀질환 진단용 공개 추론 모델 'RaDaR'(320억 파라미터) 무작위시험을 Nature Medicine에 발표 — 모델을 쓴 의사의 진단 정확도 49.4%, 인터넷 검색만 쓴 의사 28.0% (과거 증례를 글로 읽고 푼 시험, 실제 진료 검증은 아님)</span><span class="gloss">의료 AI · 진단 보조·희귀질환</span></a>
     <a href="#a94"><span class="n">94회차</span><span class="t">구글 리서치, 제미나이 기반 다중 에이전트 'Cogentic'이 수학 미해결 문제 8개 분야에서 새 결과를 냈다고 발표 — 정수 인수분해의 증명된 최선 시간 한계를 1992년 이후 처음 L[1/2]에서 L[1/3]으로 (프리프린트 단계, 동료 심사 전)</span><span class="gloss">연구 논문 · 수학</span></a>
     <a href="#a93"><span class="n">93회차</span><span class="t">피지컬 인텔리전스, 로봇 제어 모델 'π1' 공개 — 비전·언어·행동을 한 번의 사전학습에서 함께 학습, 자체 지표 '물리 과제 지평'이 이전 모델 π0.7의 39초에서 6분 53초로 (회사 자체 평가, 가중치 미공개)</span><span class="gloss">로봇 AI · 연구</span></a>
     <a href="#a92"><span class="n">92회차</span><span class="t">미국 FTC, 13세 미만 계정에 제미나이를 기본으로 켠 구글과 아동 개인정보 보호법(COPPA) 위반 혐의 합의 — 민사 제재금 10억 달러, 부모·학교가 끌 수 있는 'AI 없는 검색' 제공 의무 (법원 승인 전, 합의 명령문 원문 미열람)</span><span class="gloss">규제·정책 · 아동 개인정보</span></a>
@@ -392,6 +393,95 @@
   <!-- INDEX:END -->
 
   <!-- ENTRIES:START — 새 회차 <article class="entry">는 이 줄 바로 아래에 -->
+<article class="entry" id="a95">
+  <div class="entry-meta">
+    <span class="chip">95회차</span>
+    <span>2026년 12월 22일</span>
+    <span class="chip type">의료 AI · 진단 보조·희귀질환</span>
+  </div>
+
+  <h2 class="headword">칭화대·베이징협화의원 등 연구진, 희귀질환 진단용 공개 추론 모델 'RaDaR'(320억 파라미터) 무작위시험을 Nature Medicine에 발표 — 모델을 쓴 의사의 진단 정확도 49.4%, 인터넷 검색만 쓴 의사 28.0% (과거 증례를 글로 읽고 푼 시험, 실제 진료 검증은 아님)</h2>
+  <div class="lede">A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial · Chen H. 외 · Nature Medicine 32(12):4736–4746 · 2026년 12월 9일 온라인 게재</div>
+
+  <div class="callout blue">
+    <span class="ico">💡</span>
+    <div class="body">
+      <p>희귀질환 감별진단에 맞춰 학습시킨 320억 파라미터 공개 언어모델 RaDaR(Rare Disease Navigator)를 의사에게 쥐여 준 무작위시험 결과가 Nature Medicine에 실렸다. 논문 초록 기준으로 모델을 쓴 군의 진단 정확도는 49.4%, 인터넷 검색만 쓴 군은 28.0%로 21.4%p 차이였다(P &lt; 0.0001). 다만 환자를 직접 본 것이 아니라 이미 진단이 확정된 과거 증례의 기록을 읽고 답한 시험이고, 2차 보도에 따르면 모델을 쓴 의사는 틀린 답에도 확신하는 비율이 더 높았다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>무슨 일인가</h3>
+  <p>희귀질환은 종류가 수천 가지인데 한 의사가 평생 마주치는 것은 그중 극히 일부라서, 환자가 확진까지 여러 병원을 몇 년씩 도는 일이 흔하다. 이를 '진단 방랑(diagnostic odyssey)'이라 부른다. 범용 대규모 언어모델(LLM)이 감별진단 목록을 꽤 잘 낸다는 보고는 많았지만, 대부분 모델 혼자 시험 문제를 푼 성적이었고 "의사가 그 모델을 썼을 때 실제로 더 잘 맞히는가"를 무작위로 비교한 자료는 드물었다. 이번 논문은 모델 개발, 벤치마크 평가, 의사 대상 무작위시험, 후향 코호트 분석을 한 편에 묶었다.</p>
+  <p>논문은 12월 9일 Nature Medicine에 온라인 게재됐다(10월 16일 채택, DOI 10.1038/s41591-026-04765-0). 저자는 30여 명이고, 2차 보도에 따르면 중국 칭화대와 베이징협화의원(PUMCH)이 중심이며 글래스고대 저장소에도 소속 저자의 논문으로 등록돼 있다. 같은 연구의 프리프린트는 6월 23일 arXiv에 올라와 있었다. 보도에 따르면 모델 가중치·학습 데이터·코드가 공개됐다고 하나, 이 글을 쓰면서 저장소를 직접 열어 확인하지는 못했다.</p>
+
+  <h3><span class="marker">/</span>핵심 내용</h3>
+  <div class="facts">
+    <div class="fact"><span class="k">발표 주체</span><span class="v">Chen H. 외 30여 명 — 보도 기준 칭화대·베이징협화의원 중심의 다기관 연구진. Nature Medicine 게재</span></div>
+    <div class="fact"><span class="k">무엇을</span><span class="v">희귀질환 감별진단용 추론 언어모델 RaDaR(<b>320억 파라미터</b>). 공개 자유서술 증례 <b>49,170건</b>과 합성 증례 <b>104,666건</b>으로 학습(초록)</span></div>
+    <div class="fact"><span class="k">무작위시험</span><span class="v">1차 평가변수인 희귀질환 진단 정확도: RaDaR 보조군 <b>49.4%</b> 대 인터넷 검색군 <b>28.0%</b>, 차이 <b>21.4%p</b>, P &lt; 0.0001(초록). 중국임상시험등록 ChiCTR2500115619</span></div>
+    <div class="fact"><span class="k">시험 규모 (2차 보도)</span><span class="v">28개 병원 의사 84명 모집, 76명 완료(검색군 40명·RaDaR군 36명). 협화의원의 확진 증례 50건 중 자기 전공 5건씩. 도움 없이 풀었을 때 정확도는 검색군 11.5%·RaDaR군 13.3%로 비슷</span></div>
+    <div class="fact"><span class="k">후향 코호트</span><span class="v">베이징 병원 2곳 환자 113명의 과거 방문 기록에 모델을 다시 돌리자, <b>61.1%</b>에서 의료진이 그 병을 의심했다고 기록된 시점보다 먼저 최종 진단이 상위 5개 안에 들었다. 앞선 기간은 평균 <b>1.9개월</b>(초록)</span></div>
+    <div class="fact"><span class="k">모델 단독 성능</span><span class="v">공개 벤치마크와 외부 검증 데이터 4곳에서, 비교한 공개 모델 가운데 가장 높았다고 보고 — 6,710억 파라미터 DeepSeek-R1 포함(초록). 구체적 정확도 수치는 확인하지 못함</span></div>
+    <div class="fact"><span class="k">소요 시간·확신도 (2차 보도)</span><span class="v">증례당 약 4분으로 두 군이 비슷. 틀린 답 중 확신도 '높음' 이상 비율은 RaDaR군 65.9%, 검색군 27.1%</span></div>
+  </div>
+
+  <h3><span class="marker">/</span>어떻게 동작하나</h3>
+  <p>RaDaR는 처음부터 새로 만든 모델이 아니라 공개된 기반 모델을 희귀질환 진단에 맞게 추가 학습(미세조정, fine-tuning)한 것이다. 보도에 따르면 기반은 딥시크(DeepSeek) 계열 공개 모델이다. 초록이 밝힌 학습 방법은 두 가지다. 첫째는 추론 증류(reasoning distillation)로, 더 큰 모델이 답에 이르기까지 풀어 쓴 사고 과정을 작은 모델이 따라 배우게 하는 방식이다. 둘째는 직접 선호 최적화(DPO, direct preference optimization)로, 같은 질문에 대한 좋은 답과 나쁜 답을 쌍으로 보여 주고 좋은 쪽을 고르도록 조정하는 방식이다.</p>
+  <p>학습 재료의 3분의 2가량은 합성 증례다. 발표된 증례 보고는 흔한 희귀질환에 몰려 있고 정말 드문 병은 문헌 자체가 거의 없으므로, 질환 데이터베이스에 정리된 표현형(phenotype, 환자에게 관찰되는 증상·징후·검사 소견)을 뼈대로 다른 AI에게 가상의 환자 이야기를 쓰게 해 빈칸을 메웠다. 초록은 이 합성 데이터가 '롱테일' 질환 학습에 도움이 됐고, 시험한 범위 안에서는 양을 늘릴수록 성능이 계속 올랐다고 적었다.</p>
+  <p>무작위시험의 구조는 이렇다(세부는 2차 보도 기준). 의사를 검색군과 RaDaR군으로 무작위 배정하고, 먼저 아무 도움 없이 증례를 풀게 한 뒤 배정된 도구를 써서 다시 풀게 했다. 검색군은 인터넷 검색은 되지만 LLM은 쓸 수 없었다. 증례는 확진 직전, 즉 진단명이나 결정적 유전자·병원체 검사 결과가 나오기 전까지만 잘라서 보여 줬다. 채점은 배정을 모르는 평가자 2명이 했고, 정답과 일치하거나 더 구체적이거나 밀접하게 관련된 진단이면 정답으로 쳤다.</p>
+
+  <h3><span class="marker">/</span>왜 중요한가</h3>
+  <p>첫째, 비교 대상이 '모델 대 의사'가 아니라 '모델을 쓴 의사 대 검색을 쓴 의사'다. 진료 현장에서 실제로 선택하게 되는 것이 이 둘이므로 벤치마크 점수보다 임상에 가까운 질문이다. 보도된 참가자의 임상 경력 중앙값은 4년으로, 희귀질환을 볼 일이 적은 젊은 의사가 주 대상이었다.</p>
+  <p>둘째, 320억 파라미터면 병원이 자체 서버에서 돌릴 수 있는 크기다. 환자 기록을 외부 API로 보내지 않고도 쓸 수 있다는 뜻이고, 가중치가 공개돼 있다면 다른 기관이 자기 환자 자료로 재검증할 수 있다. 초록대로라면 전문 영역에 맞춘 작은 모델이 20배 큰 범용 추론 모델보다 이 과제에서 나았다.</p>
+  <p>셋째, 확신도 결과가 함께 보고됐다. 정확도는 올랐지만 여전히 절반은 틀렸고, 보도에 따르면 그 틀린 답을 더 확신했다. 저자들도 이를 탐색적 안전성 분석으로 제시하면서 배포 전에 과신과 자동화 편향에 대한 안전장치가 필요하다고 적었다고 한다. 지금 당장 쓸 수 있는 것은 공개된 모델과 시험 결과까지이고, 진료에 넣었을 때 확진까지 걸리는 시간이 줄어드는지는 아직 측정된 적이 없다.</p>
+
+  <div class="callout yellow">
+    <span class="ico">⚠️</span>
+    <div class="body">
+      <p><b>짚어둘 점</b> — ① <b>전향적 검증이 아니다.</b> 무작위 배정은 했지만 대상은 환자가 아니라 이미 확진된 과거 증례를 글로 옮긴 것이다. 의사는 환자를 문진·진찰하지 않았고, 평가한 것은 적어 낸 진단명이지 검사 처방·의뢰·치료·환자 결과가 아니다. 저자들도 장기 전향 연구가 필요하다고 밝혔다고 보도됐다. ② <b>문제 자체가 유리하게 짜여 있다.</b> 증례 50건은 전부 희귀질환 확진례이므로 참가자는 "답이 희귀질환"이라는 것을 사실상 알고 푼다. 실제 외래에서는 대부분이 흔한 병이고, 그 속에서 희귀질환 모델을 돌리면 위양성과 불필요한 검사가 얼마나 늘지는 이 시험으로 알 수 없다. ③ <b>규모와 일반화.</b> 완료한 의사 76명, 증례는 베이징의 병원 한 곳에서 나왔고, 의사는 온라인으로 모집됐다. 중국어 진료 기록 밖에서 재현된 결과는 없다. 외부 검증 데이터 4곳의 수치는 초록에 없어 확인하지 못했다. ④ <b>과신.</b> 틀린 답에 대한 높은 확신 비율(65.9% 대 27.1%)은 모델의 그럴듯한 추론 서술이 의사의 의심을 낮출 수 있음을 시사한다. 자동화 편향(automation bias)이 실제 진료에서 조기 진단 종결로 이어질지가 핵심 안전 쟁점이다. ⑤ <b>대조군.</b> 검색군은 LLM 사용이 금지됐다. 범용 LLM을 쓴 의사와 비교한 것이 아니므로 "전용 모델이 범용 챗봇보다 의사를 더 잘 돕는다"는 결론은 이 시험에서 나오지 않는다. ⑥ <b>데이터 오염과 빈틈.</b> 벤치마크 일부가 발표된 증례 보고에서 왔기 때문에 모델이 학습 중 본 적 있는 증례일 가능성을 배제할 수 없고, 약 2,000개 희귀질환은 학습 데이터에 아예 없다고 보도됐다. ⑦ <b>후향 코호트의 61.1%</b>는 결과를 아는 상태에서 과거 기록에 모델을 돌린 것이고 '상위 5개 안'이라는 기준이다. 그 시점에 의사가 그 목록을 보고 실제로 행동을 바꿨을지는 별개다. ⑧ <b>이 글의 확인 범위.</b> 논문 본문은 열람하지 못했다. 정확도·학습 데이터 규모·후향 코호트 수치는 저널 초록(대학 저장소 기록)과 arXiv 초록에서, 참가자 수·기저 정확도·소요 시간·확신도 수치는 2차 보도에서 가져왔다. 연구비와 이해상충 내용은 확인하지 못했다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>알아두면 좋은 용어</h3>
+  <div class="terms">
+    <div class="term">
+      <div class="en">Reasoning distillation</div>
+      <div class="ko">추론 증류. 큰 모델이 답까지 풀어 쓴 사고 과정을 학습 자료로 삼아 작은 모델이 비슷한 추론을 하도록 가르치는 방법.</div>
+    </div>
+    <div class="term">
+      <div class="en">Direct preference optimization (DPO)</div>
+      <div class="ko">직접 선호 최적화. 같은 입력에 대한 좋은 답·나쁜 답 쌍을 주고 좋은 쪽의 확률을 높이도록 모델을 조정하는 미세조정 기법.</div>
+    </div>
+    <div class="term">
+      <div class="en">Synthetic data</div>
+      <div class="ko">합성 데이터. 실제 환자 기록이 아니라 모델이나 규칙으로 만들어 낸 가상 사례. 드문 질환처럼 실제 자료가 부족한 영역을 메우는 데 쓴다.</div>
+    </div>
+    <div class="term">
+      <div class="en">Automation bias</div>
+      <div class="ko">자동화 편향. 자동화 시스템이 낸 답을 스스로 검토하지 않고 받아들이는 경향. 시스템이 틀렸을 때 오류가 그대로 통과한다.</div>
+    </div>
+    <div class="term">
+      <div class="en">Diagnostic odyssey</div>
+      <div class="ko">진단 방랑. 희귀질환 환자가 증상 발생부터 확진까지 여러 의료기관을 거치며 긴 시간을 보내는 과정.</div>
+    </div>
+    <div class="term">
+      <div class="en">Top-k accuracy</div>
+      <div class="ko">모델이 낸 후보 상위 k개 안에 정답이 들어 있는 비율. 'top-5 61.1%'는 다섯 개 후보 중 하나가 정답인 경우가 61.1%라는 뜻.</div>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>출처</h3>
+  <div class="src">
+    <div class="item"><a href="https://www.nature.com/articles/s41591-026-04765-0">A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial</a> — Nature Medicine, 2026년 12월 9일 (본문 미열람)</div>
+    <div class="item"><a href="https://eprints.gla.ac.uk/399145/">같은 논문의 대학 저장소 기록(초록·서지 정보)</a> — University of Glasgow Enlighten</div>
+    <div class="item"><a href="https://arxiv.org/abs/2606.24510">A specialized reasoning large language model for accelerating rare disease diagnosis: a randomized AI physician assistance trial</a> — arXiv 프리프린트, 2026년 6월 23일 (초록 확인)</div>
+    <div class="item"><a href="https://scienceblog.com/in-a-randomized-trial-in-nature-medicine-physicians-using-a-new-reasoning-language-model-for-rare-disease-diagnosis-were-markedly-more-accurate-than-physicians-using-internet-search-alone/">In a randomized trial in Nature Medicine, physicians using a new reasoning language model for rare-disease diagnosis were markedly more accurate…</a> — ScienceBlog, 2026년 12월</div>
+    <div class="item"><a href="https://theprimary.com/ai-tech/2026-12-11/radar-ai-rare-disease-diagnosis">Reasoning language model lifts doctor accuracy on rare disease diagnosis</a> — The Primary, 2026년 12월 11일</div>
+  </div>
+</article>
+
+  <details class="toggle">
+    <summary>지난 회차 94개</summary>
 <article class="entry" id="a94">
   <div class="entry-meta">
     <span class="chip">94회차</span>
@@ -476,9 +566,6 @@
     <div class="item"><a href="https://officechai.com/ai/googles-cogentic-multi-agent-system-uses-gemini-to-crack-decades-old-problems-in-number-theory-game-theory-and-complexity/">Google's Cogentic Multi-Agent System Uses Gemini To Crack Decades-Old Problems</a> — OfficeChai, 2026년 12월 19일</div>
   </div>
 </article>
-
-  <details class="toggle">
-    <summary>지난 회차 93개</summary>
 <article class="entry" id="a93">
   <div class="entry-meta">
     <span class="chip">93회차</span>
