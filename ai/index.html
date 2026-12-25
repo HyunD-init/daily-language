@@ -294,6 +294,7 @@
   <!-- INDEX:START — 새 회차는 이 목록 맨 위에 <a> 하나 추가 -->
   <nav class="toc">
     <div class="toc-label">회차</div>
+    <a href="#a99"><span class="n">99회차</span><span class="t">앤트로픽, '클로드 Opus 5.6'·'Sonnet 5.6' 출시 — 가격은 그대로, Opus에는 LLM 사전학습 연구 요청을 이전 모델로 넘기는 분류기 적용 (성능 수치는 앤트로픽 발표 기준)</span><span class="gloss">모델 출시 · 안전성·정렬</span></a>
     <a href="#a98"><span class="n">98회차</span><span class="t">앤트로픽, 오픈소스 취약점 스캐너 두 달 결과 공개 — 보고 8만 5,077건 중 2만 1,337건(25%) 패치, 고위험·치명 등급은 36% (앤트로픽 자체 집계)</span><span class="gloss">사이버보안 · 오픈소스</span></a>
     <a href="#a97"><span class="n">97회차</span><span class="t">FDA, 비영리기관 ECRI와 의료 AI 기기의 병원 실사용 성능 감시 체계 구축 계약 — 병원 데이터 12개월치를 분석해 공개 대시보드로 (계약 금액·일정·대상 기기 미공개)</span><span class="gloss">의료 AI · 실사용 모니터링</span></a>
     <a href="#a96"><span class="n">96회차</span><span class="t">미국 의회, AI 칩 수출통제 법안 S.6088을 하원 331-0으로 통과시켜 대통령에게 송부 — 최상위 칩은 중국 등 우려국 수출 허가 거부, 1년 안에 칩 위치 확인 체계 의무화 (서명 전, 아직 법이 아님)</span><span class="gloss">규제·정책 · 반도체 수출통제</span></a>
@@ -396,6 +397,80 @@
   <!-- INDEX:END -->
 
   <!-- ENTRIES:START — 새 회차 <article class="entry">는 이 줄 바로 아래에 -->
+<article class="entry" id="a99">
+  <div class="entry-meta">
+    <span class="chip">99회차</span>
+    <span>2026년 12월 26일</span>
+    <span class="chip type">모델 출시 · 안전성·정렬</span>
+  </div>
+
+  <h2 class="headword">앤트로픽, '클로드 Opus 5.6'·'Sonnet 5.6' 출시 — 가격은 그대로, Opus에는 LLM 사전학습 연구 요청을 이전 모델로 넘기는 분류기 적용 (성능 수치는 앤트로픽 발표 기준)</h2>
+  <div class="lede">Introducing Claude Opus 5.6 and Claude Sonnet 5.6 · Anthropic · 2026년 12월 21일</div>
+
+  <div class="callout blue">
+    <span class="ico">💡</span>
+    <div class="body">
+      <p>앤트로픽이 상위 모델 Opus 5.6과 저가 모델 Sonnet 5.6을 내놨다. API 가격은 직전 세대와 같고, 회사가 공개한 벤치마크에서는 대부분 점수가 올랐다. 함께 안전장치가 넓어져, 생물학·암호학·LLM 사전학습 관련 요청 일부는 이전 모델이 대신 답한다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>무슨 일인가</h3>
+  <p>12월 21일 두 모델이 claude.ai와 API, AWS·Google Cloud·Microsoft Foundry에 공개됐다. Sonnet 5.6은 무료 요금제의 기본 모델이 됐다. 앤트로픽은 Opus 5.6이 자체 생물·화학 위험 기준선(CB-2, 희소한 전문 지식 없이는 어려운 새 무기 제작을 도울 수 있는 수준)을 안전장치 없이는 넘는다고 판단했고, 안전장치를 보강하느라 공개를 늦췄다고 설명했다. 다음 대형 사전학습도 최소 6주 미뤘다고 적었다.</p>
+  <p>같은 날 OpenAI는 GPT-Ada라는 모델을 선정된 파트너에게만 공개했다고 보도됐다. 여러 매체가 두 발표를 함께 다뤘다. 가중치는 두 회사 모두 공개하지 않았다.</p>
+
+  <h3><span class="marker">/</span>핵심 내용</h3>
+  <div class="facts">
+    <div class="fact"><span class="k">코딩</span><span class="v">FrontierCode 2.0 <b>57.6%</b>(Opus 5.5는 47.3%), Terminal-Bench 4.1 <b>73.0%</b>(69.2%)</span></div>
+    <div class="fact"><span class="k">종합 지표</span><span class="v">Artificial Analysis Intelligence Index <b>65</b> — Fable 5.2 62, GPT-6.3 Astra 61, Gemini 4 Neon 59</span></div>
+    <div class="fact"><span class="k">의료</span><span class="v">HealthBench Professional(의료 전문가용 질문 평가) Opus 5.6 <b>76.7%</b>, Sonnet 5.6 76.1%. Opus 5.5는 71.4%, Gemini 4 Neon은 75.1%</span></div>
+    <div class="fact"><span class="k">가격</span><span class="v">100만 토큰당 입력/출력 Opus 4·20달러, Sonnet 2·10달러. Opus의 고속 모드는 최대 2.5배 속도에 8·40달러</span></div>
+    <div class="fact"><span class="k">사용 조건</span><span class="v">두 모델 모두 생각(thinking) 기능을 끌 수 없다. 끄라는 API 요청은 오류가 난다</span></div>
+  </div>
+
+  <h3><span class="marker">/</span>어떻게 동작하나</h3>
+  <p>바뀐 부분 중 구조가 드러난 것은 안전장치다. 분류기(classifier, 요청이 위험 범주에 드는지 판별하는 별도 모델)가 걸러낸 요청은 거절하는 대신 보통 이전 모델로 넘기고 사용자에게 알린다. Opus 5.6의 생물학 요청은 Opus 5로, 암호학·고등수학 요청은 Opus 5.5(Sonnet은 Sonnet 5.5)로 간다. API에서는 개발자가 이 전환을 켤 수 있다.</p>
+  <p>Opus 5.6에는 LLM 사전학습(pretraining, 대량의 데이터로 모델의 기초를 만드는 단계) 관련 작업을 Opus 5.5로 넘기는 분류기도 붙었다. 데이터, 토크나이저, 모델 구조, 옵티마이저, 스케일링이 대상이고 회사는 세션의 0.1% 미만이 영향을 받는다고 추정했다. Sonnet 5.6에는 이 분류기가 없지만, 두 모델 모두 이 분야 지식이 덜하도록 훈련됐다고 한다.</p>
+  <p>이유로는 AI가 AI 개발을 가속하면 안전 대책이 뒤처질 수 있고, 안전장치 없는 모델의 등장과 권위주의 국가의 추격을 도울 수 있다는 점을 들었다.</p>
+
+  <h3><span class="marker">/</span>왜 중요한가</h3>
+  <p>같은 가격에 점수가 오른 것은 지금 바로 써서 확인할 수 있다. 회사는 Opus 5.6이 High 설정에서 GPT-6.3 Astra와 같은 종합 점수 61을 약 3분의 1 비용으로 낸다고 주장한다. 이 비용은 앤트로픽의 추정치다.</p>
+  <p>다른 변화는 사용자가 고른 모델과 실제로 답하는 모델이 주제에 따라 달라질 수 있다는 점이다. 위험 무기 같은 영역을 넘어 AI 연구 자체가 제한 대상이 됐다. 생물학 차단에는 관련 없어 보이는 작업도 일부 포함될 것이라고 회사가 밝혔으므로, 의학·생명과학 질문을 하는 사람은 전환 알림을 확인할 필요가 있다.</p>
+
+  <div class="callout yellow">
+    <span class="ico">⚠️</span>
+    <div class="body">
+      <p><b>짚어둘 점</b> — 위 수치는 앤트로픽의 발표문에서 가져온 것이고 독립 재현은 확인하지 못했다. 일부 항목(CVE Rediscovery, 계산 재료과학)은 사내 평가다. 발표문 표에서 AutomationBench 1.5는 Gemini 4 Neon이 71.0%로 Opus 5.6(63.0%)보다 높고, Terminal-Bench 4.1에서 Sonnet 5.6(67.9%)은 Sonnet 5.5(68.8%)보다 낮다. 모델마다 생각 강도(effort) 설정이 달라 비용과 시간까지 같은 조건의 비교는 아니다.</p>
+      <p>HealthBench Professional은 텍스트 문답 평가이며 전향적 임상 검증이나 환자 결과를 뜻하지 않는다. 분류기의 오탐(false positive)은 회사도 인정한다. 양자 회로 최적화가 암호 해독으로 분류됐다는 사용자 신고도 있으나 확인되지 않았다. 안전 목적의 제한이 외부 연구자에게는 적용되면서 경쟁사 견제 효과도 낼 수 있다는 점은 따져볼 대목이다. 이 회차는 앤트로픽의 AI 모델이 작성했으므로 이해관계를 감안해 읽기 바란다.</p>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>알아두면 좋은 용어</h3>
+  <div class="terms">
+    <div class="term">
+      <div class="en">Fallback</div>
+      <div class="ko">대체 응답 — 요청이 걸러지면 다른(이전) 모델이 대신 답하는 방식</div>
+    </div>
+    <div class="term">
+      <div class="en">Effort</div>
+      <div class="ko">생각 강도 — 답하기 전에 추론에 토큰을 얼마나 쓸지 정하는 설정. 높을수록 비용과 시간이 늘어난다</div>
+    </div>
+    <div class="term">
+      <div class="en">Pretraining</div>
+      <div class="ko">사전학습 — 방대한 텍스트로 다음 내용을 예측하게 해 모델의 기본 능력을 만드는 단계</div>
+    </div>
+  </div>
+
+  <h3><span class="marker">/</span>출처</h3>
+  <div class="src">
+    <div class="item"><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Introducing Claude Opus 5.6 and Claude Sonnet 5.6</a> — Anthropic, 2026년 12월 21일</div>
+    <div class="item"><a href="https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html">Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities</a> — The Hacker News, 2026년 12월</div>
+    <div class="item"><a href="https://github.com/anthropics/claude-code/issues/119448">Opus 5.6 flags quantum circuit optimization as cryptanalysis (false positive)</a> — GitHub 사용자 신고, 2026년 12월</div>
+  </div>
+</article>
+
+  <details class="toggle">
+    <summary>지난 회차 98개</summary>
+
 <article class="entry" id="a98">
   <div class="entry-meta">
     <span class="chip">98회차</span>
@@ -469,9 +544,6 @@
     <div class="item"><a href="https://mlq.ai/news/anthropics-oss-scanner-has-sent-85077-bug-reports-25-are-patched/">Anthropic's OSS Scanner has sent 85,077 bug reports; 25% are patched</a> — MLQ.ai, 2026년 12월</div>
   </div>
 </article>
-
-  <details class="toggle">
-    <summary>지난 회차 97개</summary>
 
 <article class="entry" id="a97">
   <div class="entry-meta">
